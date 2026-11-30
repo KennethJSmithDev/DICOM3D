@@ -1,3 +1,32 @@
+# Experimental mobile continuation — 2026-11-30
+
+**State:** active source-review / bounded prototype handoff; local runtime qualification separate.
+**Revision:** mobile-20261130-01. **Writer:** Chat, GitHub connector.
+**Base:** main at `caec07409cecc937fc3fd108a7b4d589286b363e`, fast-forwarded from `57e0c3f889d51af5578de8edbb57af0771e33c17`. The prior experimental tip is an ancestor, not discarded. This document is the experimental branch's existing handoff, not a replacement for the owning local controller.
+**Doctrine:** [EGEHAR mobile protocol revision 4](https://github.com/KennethJSmithDev/EGEHAR/blob/e9a0ff08475d92507c2698f03bfc4a5049fbf7a0/docs/MOBILE_HANDOFF_PROTOCOL.md).
+
+## Active boundary
+
+Prepare the next connected-imaging integration candidate from the current v0.8.0 product source, preserving accepted NRX, alpha, standalone and IRIS/IPM boundaries. Start with a source-backed inventory of the DICOMweb integration seam; then examine terminology compatibility only as it becomes relevant. This is a prototype investigation, not clinical, production or release qualification.
+
+Read current branch identity, [README](README.md), [roadmap](ROADMAP.md), and the relevant [historical interoperability evidence](docs/INTEROPERABILITY_065.md). Read the existing [NRX handoff](research/nrx/HANDOFF.md) and [alpha handoff](prototypes/alpha/README.md) only for the affected contracts. The historical source-review section below is retained unchanged. Reconcile newer evidence rather than restarting completed experiments.
+
+Upstream source leads: [DICOMweb](https://github.com/intersystems-ib/dicomweb) and [terminology server listing](https://openexchange.intersystems.com/package/iris-terminology-server). Pin actual upstream revisions, inspect licenses, interfaces, tests and dependencies, and establish the smallest reusable seam. Do not assume a working package install demonstrates end-to-end DICOM3D integration or that a terminology API supports every FHIR version.
+
+**Authority:** read-only GitHub/source review, bounded disposable synthetic checks in the current Chat environment when available and expressly authorized by the invoking user, and public-safe handoff/receipt documentation on experimental within the user's authorized scope. No new Codex/Work task, CI dispatch, deployment, registry publication, release, default-branch merge, force push, or local machine mutation. Do not publish private evidence, local-only source, medical data, credentials or unadmitted assets. Current user directions govern; this document does not grant additional permissions.
+
+**Accepted evidence:** v0.8.0 source/release scope in README and the distinct historical NRX and interoperability receipts below. GitHub source inspection cannot establish local fixture state, current GPU/IRIS runtime results or later local qualification. Preserve local ownership; mark inaccessible evidence UNOBSERVED/NOT RUN rather than assuming success or failure. No redundant runtime campaign while another executor owns it.
+
+**Acceptance for this first slice:** exact source refs; current product and upstream data/control path; existing capabilities vs smallest missing socket; proposed adapter boundary with authority/provenance, source identity, geometry and failure requirements; focused tests or explicitly NOT RUN checks. If a synthetic experiment is performed, record actual inputs, commands, outcomes and limits. Do not call it live IRIS/PACS or clinical qualification.
+
+**Next role/action:** Chat reviewer: reconcile the latest available receipts, trace one authenticated discovery/retrieval-to-viewer path from pinned upstream and DICOM3D source, and return one evidence receipt plus the smallest justified next action. Advance only within current user authorization; stop on local-only evidence, budget exhaustion or consequential design/publication decisions. Preserve previously accepted milestones.
+
+**Writeback:** use this existing file and append a concise public-safe result, source identity, limits and next action after meaningful work. Recheck current branch and blob before writing; preserve concurrent work. If writeback is unavailable/unauthorized, return UNSAVED/PENDING. CompDocs registry is derived navigation, not a separate active controller; do not write another repository without authorization.
+
+---
+
+## Preserved historical handoff
+
 > Historical source-review handoff. Public `main` and `experimental` now include the released v0.7.0-alpha.1; use the [current README](README.md), [downloads](docs/DOWNLOADS_070_ALPHA.md) and [roadmap](ROADMAP.md). Earlier checkpoint and qualification boundaries below are preserved, not silently promoted.
 
 # NRX and DICOM3D v0.7.0-alpha.1 — independent review
