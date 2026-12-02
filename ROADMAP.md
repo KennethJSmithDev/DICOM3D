@@ -16,10 +16,18 @@ These structured milestone sections are the canonical input to the separate inte
 - Limits: 1,205 male and 1,235 female-composite draw owners are not organ counts. Female placement is approximate. H000 volume display is not whole-scan organ segmentation. No patient registration or clinical validation.
 - Media: [Actual male Scientific capture](docs/images/visual-070-male-scientific.png); [actual female composite](docs/images/visual-070-female-composite.png); [actual H000](docs/images/visual-070-h000.png).
 
-### public-readiness | Make the current alpha easier to try and understand
+### platform-080 | v0.8.0 — Anatomy & Imaging Foundation
+- Status: AVAILABLE
+- Outcome: Current React/Three/R3F platform, NRX atlas rendering where supported, H000 and H001 teaching workflows, and standalone Core and IRIS/IPM fresh-install paths.
+- Evidence: [Published v0.8.0](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.8.0); [current scope](README.md); [installation](docs/INSTALL_080.md); [Open Exchange listing](https://openexchange.intersystems.com/package/DICOM3D).
+- Acceptance: Preserve separately qualified fresh source-directory and exact archive IPM loads, authenticated access, restart and uninstall, and the standalone Core release. Scope remains bound to each recorded artifact and environment.
+- Limits: Open Exchange displays v0.8.0 (observed December 1, 2026); that listing does not prove the exact community IPM registry payload, a published Docker image update, Pages update, or installed upgrade/rollback. No clinical claim.
+- Media: Use the version-identified captures and release evidence; do not imply the current live demo is v0.8.0 without readback.
+
+### public-readiness | Make the current platform easier to try and understand
 - Status: IN_DEVELOPMENT
-- Outcome: Align installation, architecture, roadmap and beginner documentation with the released alpha; prepare genuine demonstration footage and a separate interactive roadmap.
-- Evidence: [Beginner guide](docs/BEGINNER_GUIDE.md); [installation](docs/INSTALL_070_ALPHA.md); [media capture contract](docs/DEMONSTRATION_MEDIA.md).
+- Outcome: Align installation, architecture, roadmap and beginner documentation with the released v0.8.0 platform; prepare genuine demonstration footage and a separate interactive roadmap.
+- Evidence: [Beginner guide](docs/BEGINNER_GUIDE.md); [installation](docs/INSTALL_080.md); [media capture contract](docs/DEMONSTRATION_MEDIA.md).
 - Acceptance: Verified links/artifact names, preserved branding/runtime/rollback, accessible local roadmap preview, source-bound public-safe media, and operator review before commit or publication.
 - Limits: This documentation/media candidate changes no product feature, frozen runtime, public deployment or version. Publication remains separately approved.
 - Media: Released screenshots illustrate actual behavior; review-candidate recordings remain unpublished until approved.
@@ -32,20 +40,20 @@ These structured milestone sections are the canonical input to the separate inte
 - Limits: Eighteen residual files have overlap/laterality dispositions. A held file is not necessarily a missing organ. No mirroring, relabeling or new geometry solely to inflate a count.
 - Media: Record demonstrated source selections; unresolved anatomy must not be illustrated as completed functionality.
 
-### connected-imaging | Proposed v0.8 direction — connected imaging and learning
-- Status: PLANNED
+### connected-imaging | Proposed v0.9.0 direction — connected imaging and learning
+- Status: IN_DEVELOPMENT
 - Outcome: Compose existing ingestion, Orthanc/IRIS retrieval and source-linked imaging into a usable supported-study path, while standalone anatomy remains independent.
-- Evidence: [Architecture](docs/ARCHITECTURE.md); [installation scope](docs/INSTALL_070_ALPHA.md); [current acceptance](docs/RELEASE_070_ALPHA_ACCEPTANCE.md).
+- Evidence: [Architecture](docs/ARCHITECTURE.md); [historical interoperability](docs/INTEROPERABILITY_065.md); [v0.8.0 scope](README.md); [experimental source review](https://github.com/KennethJSmithDev/DICOM3D/blob/9f88a5df3cdd37b646498cabfaaaf3d5d75e0349/EXPERIMENTAL_HANDOFF.md); [reconciliation](RECONCILIATION_HANDOFF.md).
 - Acceptance: Authorized retrieval reaches the frontend with verified source identities, values and spatial transforms; clear authentication/failure states, source-linked findings where supported, and beginner contextual learning.
-- Limits: Historical retrieval and an installed IRIS viewer are not a packaged live PACS workflow. DICOM SR/SEG, FHIR findings and generic local admission need explicit contracts and gates. AI Hub is a separate deployment path.
+- Limits: Historical retrieval and an installed IRIS viewer are not a packaged live PACS workflow. DICOM SR/SEG, FHIR findings and generic local admission need explicit contracts and gates. [DICOM3D_AI](https://github.com/KennethJSmithDev/DICOM3D_AI) is a separate product and is not a DICOM3D runtime dependency. Optional AI provider integration requires independent evidence.
 - Media: Use public/synthetic studies for distributable examples; private imaging and reports stay local.
 
-### reproducible-platform | Proposed v0.9 / beta direction — installation and recovery
+### reproducible-platform | Proposed beta direction — installation and recovery
 - Status: PLANNED
 - Outcome: Make Core/IRIS installation, setup guidance, compatibility and updates reproducible for people unfamiliar with the project.
-- Evidence: [Installation](docs/INSTALL_070_ALPHA.md); [versioning](VERSIONING.md); [proposed release process](docs/RELEASE_AUTOMATION_PLAN.md).
+- Evidence: [Installation](docs/INSTALL_080.md); [versioning](VERSIONING.md); [proposed release process](docs/RELEASE_AUTOMATION_PLAN.md).
 - Acceptance: Fresh-machine reproduction, clear dependency/security requirements, supported update and settings/data-preserving rollback, accessibility checks and independently qualified distributions.
-- Limits: A Core setup wizard and installed-update flow are not delivered by alpha.1. Fresh install is not migration evidence. Registry publication and live interoperability remain independent decisions.
+- Limits: A Core setup wizard and installed-update flow are not established by v0.8.0 fresh-install evidence. Fresh install is not migration evidence. Registry publication and live interoperability remain independent decisions.
 - Media: Record real setup/recovery workflows only after their acceptance gates pass.
 
 ### stable-platform | Proposed v1.0 — stable anatomy and imaging platform
@@ -66,6 +74,7 @@ These structured milestone sections are the canonical input to the separate inte
 
 ## Preserved release history
 
+- [v0.8.0](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.8.0): current Anatomy & Imaging Foundation release; [installation](docs/INSTALL_080.md). Listing, registry artifact, Docker image and deployed demo have independent identities.
 - [v0.7.0-alpha.1](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.7.0-alpha.1): Three.js/R3F Anatomy & Imaging Foundation prerelease; [distribution boundaries](docs/DOWNLOADS_070_ALPHA.md).
 - [v0.6.5](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.6.5): preserved Babylon Lite release and static rollback; original artifacts remain immutable.
 - [v0.6.0 installation history](docs/INSTALL_060.md): earlier distributions retain their own qualification/source identities.
