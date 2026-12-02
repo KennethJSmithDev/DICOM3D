@@ -1,7 +1,7 @@
 # Experimental mobile continuation — 2026-11-30
 
 **State:** active source-review / bounded prototype handoff; local runtime qualification separate.
-**Revision:** mobile-20261130-02. **Writer:** Chat, GitHub connector.
+**Revision:** mobile-20261201-03. **Writer:** Chat, GitHub connector.
 **Base:** main at `caec07409cecc937fc3fd108a7b4d589286b363e`, fast-forwarded from `57e0c3f889d51af5578de8edbb57af0771e33c17`. The prior experimental tip is an ancestor, not discarded. This document is the experimental branch's existing handoff, not a replacement for the owning local controller.
 **Doctrine:** [EGEHAR mobile protocol revision 4](https://github.com/KennethJSmithDev/EGEHAR/blob/e9a0ff08475d92507c2698f03bfc4a5049fbf7a0/docs/MOBILE_HANDOFF_PROTOCOL.md).
 
@@ -39,6 +39,14 @@ Upstream source leads: [DICOMweb](https://github.com/intersystems-ib/dicomweb) a
 **Verification / limits:** GitHub branch comparison, immutable source refs, directory listings and source/test inspection performed; code search returned no matches and was replaced by direct contents reads. All three repository workflows are manual-dispatch only at reviewed source; no CI dispatched. Existing test-verified-volume.mjs and upstream integration.mjs identified; neither executed here. No live IRIS, Orthanc, GPU, local fixture, package install or clinical claim. Current local evidence remains owned by the local qualification controller; no new duplicate runtime campaign. Historical interoperability/NRX receipts preserved. Documentation alone is not a new acceptance gate.
 
 **Next exact action (Chat reviewer):** reconcile the existing local DICOMweb H000 qualification receipt (or its screened summary) against this pinned QIDO/WADO-to-verified-volume seam; inspect only the existing producer/adapter evidence for the raw-versus-multipart and UID/correlation boundary, then record PASS/PARTIAL/BLOCKED at its actual scope. Do not start another runtime campaign or implement a competing adapter while the local owner is active. If the receipt is inaccessible, mark that boundary BLOCKED/UNOBSERVED and preserve this source review.
+
+## Documentation reconciliation — mobile-20261201-03
+
+**Result:** documentation-only reconciliation on experimental, based on `f341111953d180fe19295e3210619f5e2e3c1eca`. Current roadmap distinguishes released v0.8.0, proposed v0.9.0 connected imaging and the separate beta installation/recovery objective; no milestone promotion or version change. The two historical alpha installation/download documents now distinguish the published [Open Exchange listing](https://openexchange.intersystems.com/package/DICOM3D) (displayed v0.8.0 on 2026-12-01) from independently unverified exact registry artifact resolution. Historical release artifacts and hashes unchanged.
+
+**Ownership:** operator retired AIHub-Contest-Build (`8631beab6717b1508aa86437c68f4acbe5ea083a`) from active DICOM3D development; its successor [DICOM3D_AI](https://github.com/KennethJSmithDev/DICOM3D_AI) is independent. At its observed main `bdeae01573d32d3ee446cdb508a4bdec9e425b87`, Build154 native source, fixtures, model configuration, Compose and selection schema match the former branch's Git identities; frontend/scripts differ. No merge back into DICOM3D or physical ref deletion performed. Optional AI authentication/provider integration remains separate from Core and MCP tool access; no new published support claim.
+
+**Scope:** preserve all active DICOMweb/I001 and NRX boundaries; no CI, source or distribution changes, main update, provider authentication, runtime or registry tests. The previous DICOMweb receipt's next exact action remains unchanged. This documentation reconciliation is not acceptance of a new runtime milestone.
 
 ---
 
