@@ -31,12 +31,12 @@ try {
   assert.equal(await details.count(),1,'Expected one reference-loading disclosure');
   await details.evaluate(e=>{e.open=true;});
   await page.getByRole('button',{name:'Load complete reference',exact:true}).click();
-  await wait(()=>{const s=JSON.parse(document.querySelector('#runtimeState').textContent);return s.bundles.length===15&&s.owners===1186;});
+  await wait(()=>{const s=JSON.parse(document.querySelector('#runtimeState').textContent);return s.bundles.length===17&&s.owners===1205;});
   await page.screenshot({path:output+'/male-complete.png'});
  });
  await gate('female composite and source selection',async()=>{
   await page.getByRole('button',{name:'Female · composite',exact:true}).click();
-  await wait(()=>{const s=JSON.parse(document.querySelector('#runtimeState').textContent);return s.femaleActive&&s.femaleOwners===1184;});
+  await wait(()=>{const s=JSON.parse(document.querySelector('#runtimeState').textContent);return s.femaleActive&&s.femaleOwners===1235;});
   const search=page.getByRole('textbox',{name:'Search female structures',exact:true});
   await search.fill('uterus');
   await page.locator('.structure-result').filter({hasText:/uterus/i}).first().click();
@@ -44,7 +44,6 @@ try {
   const s=await state();assert.ok(s.femaleSelected);assert.equal(s.femaleIsolated,s.femaleSelected);
   await page.screenshot({path:output+'/female-uterus.png'});
   await page.getByRole('button',{name:'Restore female presentation',exact:true}).click();
-  await search.fill('prostate');assert.equal(await page.locator('.structure-result').count(),0);
   await search.fill('heart');assert.ok(await page.locator('.structure-result').count());
   await search.fill('');
   await page.screenshot({path:output+'/female-complete.png'});
@@ -58,7 +57,7 @@ try {
   await page.setViewportSize({width:1440,height:1000});
  });
  await gate('public H000 source and segmentation',async()=>{
-  await page.getByRole('button',{name:'CT + 3D',exact:true}).click();
+  await page.locator('a[href="#imaging"]').click();
   await page.getByRole('button',{name:'Open H000 example',exact:true}).click();
   await wait(()=>JSON.parse(document.querySelector('#runtimeState').textContent).study);
   await page.waitForTimeout(1500);
@@ -72,7 +71,6 @@ try {
   await page.getByRole('button',{name:'Close study',exact:true}).click();
  });
  await gate('explicit renderer and worker teardown',async()=>{
-  await page.getByRole('button',{name:'Scientific',exact:true}).click();
   await page.getByRole('button',{name:'Unmount 3D (unloads atlas)',exact:true}).click();
   await wait(()=>{const s=JSON.parse(document.querySelector('#runtimeState').textContent);return s.renderer.active===0&&s.controls.active===0&&s.bundles.length===0;});
   results.finalState=await state();

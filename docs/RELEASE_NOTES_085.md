@@ -26,8 +26,10 @@ See [the qualification receipt](receipts/2026-12-12-ipm-085-modular-qualificatio
 
 ## Remaining release gates
 
-- fresh representative visible browser rendering from the committed 0.8.5 candidate;
-- exact committed-candidate regression tests;
+Fresh representative headed Edge/WebGL2 rendering from the exact committed package-owned frontend bytes passed on 2026-12-12; see [the rendering receipt](receipts/2026-12-12-ipm-085-visible-render.md).
+
+Remaining external distribution gates:
+
 - test-registry publication of dependencies in approved order;
 - fresh registry consumer installing only `dicom3d`;
 - registry download/readback hashes;

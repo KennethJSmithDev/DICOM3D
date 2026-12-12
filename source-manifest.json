@@ -348,8 +348,8 @@
       "sha256": "e24a5728641d3b6e4e1b814516a3476f3849f385fdaf17a334b2c30c6eae76a4"
     },
     "docs/RELEASE_NOTES_085.md": {
-      "bytes": 1678,
-      "sha256": "8f6cee41e5bd4c39496de0ee09942443174d636eb870e2a11d39b77de98f74ba"
+      "bytes": 1790,
+      "sha256": "d14ae1c83dc39383955f6d6e56c03a5dd9b418d175b3f848e56136d4d37eec05"
     },
     "docs/ROADMAP_PREVIEW.md": {
       "bytes": 1195,
@@ -436,8 +436,12 @@
       "sha256": "ffdcf00e29ae06231c31a08464e2f7db00fb2c282de2cff6f9af06bff5ed0f43"
     },
     "docs/receipts/2026-12-12-ipm-085-modular-qualification.md": {
-      "bytes": 2823,
-      "sha256": "9792ef4cf4994313bed17bf2b736bfbafd575ccfba20ea6380451aae890cb2d0"
+      "bytes": 2926,
+      "sha256": "4240f15eb86fa10874f8a7027555e5b76843f9962a290d7d6f592de6eeb992d5"
+    },
+    "docs/receipts/2026-12-12-ipm-085-visible-render.md": {
+      "bytes": 3678,
+      "sha256": "e4d9ae587986af6e23f0eb8c813262880c6a17b7a32d463936a90b51b18e5e8e"
     },
     "docs/releases/070-alpha1-assets.json": {
       "bytes": 2013,
@@ -3444,8 +3448,8 @@
       "sha256": "623de3eb3fde85bab5e233e6fc012377498d00d101f13cf1388173635455d1b4"
     },
     "scripts/test-alpha-browser.mjs": {
-      "bytes": 6465,
-      "sha256": "5c79acab620ac8c2834add48d31ee09edf733fb6c9b97796bdf51f43482f805f"
+      "bytes": 6277,
+      "sha256": "c7ac610e0b4358fc71efe6cb6669b5a4999672318239c583def01aa16f8508b7"
     },
     "scripts/test-alpha-distribution.mjs": {
       "bytes": 4185,

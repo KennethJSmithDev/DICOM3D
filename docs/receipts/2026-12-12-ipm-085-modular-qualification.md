@@ -38,4 +38,4 @@ The largest measured Base64 payload is 56,367,328 bytes, substantially below the
 
 ## Not established
 
-This receipt does not claim public/test-registry publication, Open Exchange mutation, fresh visible browser rendering or release approval.
+This receipt does not claim public/test-registry publication, Open Exchange mutation or release approval. Fresh representative visible rendering was qualified separately after commit; see `docs/receipts/2026-12-12-ipm-085-visible-render.md`.
