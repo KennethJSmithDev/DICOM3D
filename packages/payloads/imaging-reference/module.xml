@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-imaging-reference.ZPM">
+    <Module>
+      <Name>dicom3d-imaging-reference</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D package-owned payload: imaging reference</Description>
+      <Packaging>module</Packaging>
+      <FileCopy Name="public/assets/UMD_221129_001_seg.nii-dpi5Qs1q.gz" Target="{$cspdir}dicom3d/assets/UMD_221129_001_seg.nii-dpi5Qs1q.gz" />
+      <FileCopy Name="public/assets/UMD_221129_001_t2.nii-CytkCKDv.gz" Target="{$cspdir}dicom3d/assets/UMD_221129_001_t2.nii-CytkCKDv.gz" />
+      <FileCopy Name="public/assets/fibroid-j8W9rm3I.jpg" Target="{$cspdir}dicom3d/assets/fibroid-j8W9rm3I.jpg" />
+      <FileCopy Name="public/assets/t2w_GA22_atlas.nii-DaiIkpwY.gz" Target="{$cspdir}dicom3d/assets/t2w_GA22_atlas.nii-DaiIkpwY.gz" />
+      <FileCopy Name="public/assets/t2w_GA22_tissue.nii-xLUyaiAu.gz" Target="{$cspdir}dicom3d/assets/t2w_GA22_tissue.nii-xLUyaiAu.gz" />
+      <FileCopy Name="public/assets/twins-CeG7HLgi.jpg" Target="{$cspdir}dicom3d/assets/twins-CeG7HLgi.jpg" />
+      <FileCopy Name="reference/public/demo/h000/NOTICE.md" Target="{$cspdir}dicom3d/demo/h000/NOTICE.md" />
+      <FileCopy Name="reference/public/demo/h000/ct.npy.bin" Target="{$cspdir}dicom3d/demo/h000/ct.npy.bin" />
+      <FileCopy Name="reference/public/demo/h000/lesion.glb" Target="{$cspdir}dicom3d/demo/h000/lesion.glb" />
+      <FileCopy Name="reference/public/demo/h000/mask.npy.bin" Target="{$cspdir}dicom3d/demo/h000/mask.npy.bin" />
+      <FileCopy Name="reference/public/demo/h000/source-binding.json" Target="{$cspdir}dicom3d/demo/h000/source-binding.json" />
+    </Module>
+  </Document>
+</Export>

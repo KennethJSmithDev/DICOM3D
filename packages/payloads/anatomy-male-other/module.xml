@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-anatomy-male-other.ZPM">
+    <Module>
+      <Name>dicom3d-anatomy-male-other</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D package-owned payload: anatomy male other</Description>
+      <Packaging>module</Packaging>
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-other.glb" Target="{$cspdir}dicom3d/atlas/male-classified-other.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-other.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-other.manifest.json" />
+    </Module>
+  </Document>
+</Export>

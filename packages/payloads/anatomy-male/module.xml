@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-anatomy-male.ZPM">
+    <Module>
+      <Name>dicom3d-anatomy-male</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D male anatomy composition package</Description>
+      <Packaging>module</Packaging>
+      <Dependencies>
+        <ModuleReference>
+          <Name>dicom3d-anatomy-male-systems</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-anatomy-male-other</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-anatomy-male-unclassified-upper</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-anatomy-male-unclassified-lower</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-anatomy-male-metadata</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+      </Dependencies>
+    </Module>
+  </Document>
+</Export>

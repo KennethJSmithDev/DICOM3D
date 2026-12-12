@@ -17,7 +17,11 @@ def indexed(name):
 manifest = json.loads(indexed('source-manifest.json'))
 alpha_version = json.loads(indexed('prototypes/alpha/three-prototype/package.json'))['version']
 assert alpha_version in {'0.7.0-alpha.1', '0.7.0-alpha.2', '0.7.0', '0.8.0'}
-assert manifest['version'] == alpha_version and manifest['profile'] == 'three-r3f-alpha'
+if manifest.get('profile') == 'modular-ipm':
+    assert manifest['version'] == '0.8.5'
+    assert alpha_version == '0.8.0'
+else:
+    assert manifest['version'] == alpha_version and manifest['profile'] == 'three-r3f-alpha'
 paths = list(filter(None, git('ls-files', '-z').decode().split('\0')))
 assert 'scripts/staged_git.py' in paths, 'Required staged source missing: scripts/staged_git.py'
 assert set(manifest['files']) == set(paths) - {'source-manifest.json', 'distribution-manifest.json'}
@@ -57,7 +61,7 @@ objects = git('rev-list', '--objects', args.base + '..HEAD')
 sizes = subprocess.check_output(['git', 'cat-file', '--batch-check=%(objectname) %(objecttype) %(objectsize) %(rest)'], input=objects, cwd=root).decode().splitlines()
 blobs = [line.split(' ', 3) for line in sizes if ' blob ' in line]
 assert all(int(fields[2]) < 100_000_000 for fields in blobs), 'Oversized ordinary Git object in outgoing ancestry'
-print(json.dumps({'status':'PASS', 'version':manifest['version'], 'indexedFiles':len(paths),
+print(json.dumps({'status':'PASS', 'sourceVersion':manifest['version'], 'frontendVersion':alpha_version, 'indexedFiles':len(paths),
                   'changedFilesScreened':len(changed), 'outgoingBlobs':len(blobs),
                   'largestOutgoingBlobBytes':max([int(b[2]) for b in blobs], default=0),
                   'manualOnlyWorkflows':True, 'sponsorsPreserved':True,

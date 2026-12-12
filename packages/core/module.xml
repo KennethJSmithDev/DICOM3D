@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-core.ZPM">
+    <Module>
+      <Name>dicom3d-core</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D headless IRIS API and imaging-binding core</Description>
+      <Packaging>module</Packaging>
+      <SourcesRoot>src</SourcesRoot>
+      <Resource Name="DICOM3D.Binding.CLS" />
+      <Resource Name="DICOM3D.Health.CLS" />
+      <FileCopy Name="notices/DICOM3D-Core-LICENSE.txt" Target="{$mgrdir}dicom3d-core-notices/0.8.5/LICENSE" />
+      <FileCopy Name="notices/DICOM3D-Core-NOTICE.txt" Target="{$mgrdir}dicom3d-core-notices/0.8.5/NOTICE" />
+      <WebApplication Name="/dicom3d-api" NameSpace="USER" DispatchClass="DICOM3D.Health" Recurse="0" ServeFiles="0" AutheEnabled="32" Resource="%Development" GroupById="DICOM3D" CookiePath="/" />
+    </Module>
+  </Document>
+</Export>

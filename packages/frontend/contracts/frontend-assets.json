@@ -1,0 +1,626 @@
+{
+  "files": {
+    "LICENSE": {
+      "bytes": 11560,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    "NOTICE": {
+      "bytes": 753,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "284e3151e46ae17b1dbd10fbeec2c947a6b93b088650f2929d859be21b717c7d"
+    },
+    "assets/CRL-SOURCE-NOTICE-CZLTcZw-.txt": {
+      "bytes": 2404,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "90a061354400068f23b2c89b36dc86610071d5de83d30ca96fcc65de8231283a"
+    },
+    "assets/EpicSandboxPanel-RFQ0k4km.js": {
+      "bytes": 13216,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "82f1c12c260349725ac77128cdca8f7acb0c255cb1957f76b47e5c9eac7fae20"
+    },
+    "assets/FetalBrainExplorer-Bu4wnhMR.css": {
+      "bytes": 1817,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "7f660f50a03b0501a957be6f449ee083b4f0930610ef1a726a587883f0cf1558"
+    },
+    "assets/FetalBrainExplorer-DDhVJDeu.js": {
+      "bytes": 8145,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "eb9b5bf4c110ea2bd3086bab81569bf1f6ec3da7d72ae3850da86616cb655057"
+    },
+    "assets/FetalTissueSurface-DXRbgbjg.css": {
+      "bytes": 476,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "28736c5675b524c046e65936cca49b60aa18aef74c102718da996c75edbbbf01"
+    },
+    "assets/FetalTissueSurface-QHOkMdhR.js": {
+      "bytes": 9046,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "8298caf9fafd5ebdb56a42ea177a38150841973e9f2fb522b23e53d41243b5c9"
+    },
+    "assets/MyomaExplorer-7AVCLQl1.css": {
+      "bytes": 1115,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "8eb34f6ef857f618d31ba178fc75c61d9b2a74064ce1e9ccd1edef5d2e7d2585"
+    },
+    "assets/MyomaExplorer-DpYg3CgN.js": {
+      "bytes": 12055,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "12f00d3d28b3021f85066c75009a54986da5136a7fd3bfe692392a43cd7d7592"
+    },
+    "assets/PlacentaReference-B16P0217.js": {
+      "bytes": 7998,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "1af7fa51e70f1e829e8ef9c8e238346efdb757dcdc84abc7195f31b4f7da3291"
+    },
+    "assets/PlacentaReference-Ciq5Jvss.css": {
+      "bytes": 1117,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "0c15623eb4ac515b7dabca0bc83b51ae4f94bfe36beed53ec878a7d97e93a0c8"
+    },
+    "assets/SmartSyntheticPanel-CGLPmdpr.js": {
+      "bytes": 22245,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "cabb0c93aa98bce0524f8a7e34887a8df0f1a67c51bf1c81654771a05c3a09fb"
+    },
+    "assets/T2WAtlas_labelkey-tissue-CRUwLVvO.txt": {
+      "bytes": 2591,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "678f7df75ba0d594aaf17eaf49897daf063a2ac2711886feb1b012fb5df3a323"
+    },
+    "assets/UMD-NOTICE-Cx_-idnK.txt": {
+      "bytes": 843,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "2036bfa87736e4fbf11beae3225d144558b505ffe58723f7bfef0f39afb7ca51"
+    },
+    "assets/UMD_221129_001_seg.nii-dpi5Qs1q.gz": {
+      "bytes": 22332,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "779f34c85bd1cf3e32e5e700db559cb13f5427cfe8623a3c24a115551da5b573"
+    },
+    "assets/UMD_221129_001_t2.nii-CytkCKDv.gz": {
+      "bytes": 7117826,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "1b120daa7e86e8bffda8017007aa2363005cd9ba5d5462bf63e772b2a0e4bae1"
+    },
+    "assets/UmdUterusReference-CpBDIDpE.js": {
+      "bytes": 2233,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "b4fdaca3257c1096d91683ec1943328aeba1da0b9639530625414c24f551eae4"
+    },
+    "assets/__vite-browser-external-BtIiOxWW.js": {
+      "bytes": 113,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "2679ef840ec23659b0fa4c5d5cefe4878d00fa69bd73faa41b66c788cb98bfcb"
+    },
+    "assets/atlas-gpu-_zASOIh0.js": {
+      "bytes": 17415,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "898cc4c92da858bc34452926b94a0f9fa71f2f19e11e653a1e8be2206102c5a2"
+    },
+    "assets/carnegie-stage20-LH1Cwx0s.glb": {
+      "bytes": 8693412,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "db01df5a04b16fe6fa175d1e3605d883a0ab5cb8113592e96b6b8fc0bb58a6dc"
+    },
+    "assets/ct-spatial-DBQBJiet.js": {
+      "bytes": 1512,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "d3237fdd2abfdbf1c46e32612a44d351d4061418b3a9dd40d0bef5cb922e9dd2"
+    },
+    "assets/fetal-brain-DKMBGb3-.js": {
+      "bytes": 4352,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "1f286da22ea9b7b83a23272daed0ef6f7db6ece169a504c50f654101b96bed83"
+    },
+    "assets/fetus-in-uterus-BW8kn3SM.png": {
+      "bytes": 182835,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "a079aa76aa413be67d189fbbc9a930286742668c50d32f45be51264946c27cf3"
+    },
+    "assets/fhir-readonly-openapi-BuH2hvaV.js": {
+      "bytes": 3859,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "005bb20589798aec04047e3f8962b7490cca93149dc3a89c47c39191436e3415"
+    },
+    "assets/fibroid-j8W9rm3I.jpg": {
+      "bytes": 722530,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "95b10c2e1e16c5a92721c157f54144ac0150ae2c3e8593972a60393de7bab03c"
+    },
+    "assets/hra-full-term-DYO0M0Bj.glb": {
+      "bytes": 4918168,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "972ced14fda2e34dbba62af285345c72d56ae28885be6b38398db2bff775587f"
+    },
+    "assets/index-DTFNjcHd.css": {
+      "bytes": 27839,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "ee381c0b34ad7977b3c11ab14c987d19923cdd95a8fa47ecb238aa0c8097749a"
+    },
+    "assets/index-PXLrh3SV.js": {
+      "bytes": 2067132,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "4d629d83fc78733f8ef80ee8ba858557b0b78c290683fd10733a06cd9336784d"
+    },
+    "assets/jsx-runtime-MZURdZre.js": {
+      "bytes": 8567,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "66faf4691e35525cdcf6dcf7420b167664633837f787ddcde86bceca0237ace2"
+    },
+    "assets/native-study-B5vLP6PN.js": {
+      "bytes": 67446,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "199037057cab9367bfb2ac6dc9a1c33bc0680b741d6efcdec8248be25ecb7782"
+    },
+    "assets/native-study-runtime-CWngpZp5.wasm": {
+      "bytes": 127378,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "99d8be883c016564d49b84bb3c13c3768406934970429207ad0b84f6a402eb1a"
+    },
+    "assets/nrx-reference-worker-BVTUSoQr.js": {
+      "bytes": 1418,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "9245682fced5479b3c02b22ea69b357e4593a83ed222213473c33cdc842854f2"
+    },
+    "assets/nrx-runtime-7TkXZuTP.wasm": {
+      "bytes": 69914,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "ed4e5444ec1374168fd2f9e7866b8790d0e82372acaaa1cea864419e0749227a"
+    },
+    "assets/nrx-surface-DMKL5EHT.js": {
+      "bytes": 3772,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "265ba69e11cb2a4669feec6ea217f50332cc14b10f18194059cb450a6fbcbd52"
+    },
+    "assets/nrx-worker-BO_EnPT5.js": {
+      "bytes": 12811,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "beb1b17c110d115f6ae31b34a699efe5bbe99fcd53b879e09b2578d8c868e908"
+    },
+    "assets/public-asset-cache-BFw2mW6w.js": {
+      "bytes": 2936,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "c7978615ec3a0645fd9fc0909158d01bc367f1ad8b636398df5372cfc4bdefda"
+    },
+    "assets/scene-ownership-tzOAqvYl.js": {
+      "bytes": 45516,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "8905b09beda0f10fe5b6cf31c7fc98151cfb6ce306c66d9c744597ba480dbe25"
+    },
+    "assets/smart-pkce-DMglXBAK.js": {
+      "bytes": 602,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "2bd3359d7df16db65123088a7f02a503b16625f9840676b3ae902739cf9fb665"
+    },
+    "assets/t2w_GA22_atlas.nii-DaiIkpwY.gz": {
+      "bytes": 675662,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "506d9cd61a3d5ee816283ae87945b4d466171e4e1ee50ba0a11fd2c7a6291ad1"
+    },
+    "assets/t2w_GA22_tissue.nii-xLUyaiAu.gz": {
+      "bytes": 43301,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "dbcf9a93669a4942f995d9e2e20ad68c4d5e995cbfa489ced7d06186cb3aecac"
+    },
+    "assets/three.core-rb3tnkwe.js": {
+      "bytes": 369741,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "b32694773558b66f75bb8b2b5f125d0e9214ee6acc0caa55d7608471e62f705f"
+    },
+    "assets/twins-CeG7HLgi.jpg": {
+      "bytes": 633942,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "8b534c82a9b49fb19d642cb873a7fbb6c8d5df7aa67c5b7439e30ba4cc776892"
+    },
+    "atlas/LICENSE.md": {
+      "bytes": 1009,
+      "package": "dicom3d-anatomy-male-metadata",
+      "sha256": "bab5d23320d2aaacbd72f9f5d62b082fb6319b3de434f75ad587c7e5dfdff024"
+    },
+    "atlas/index.json": {
+      "bytes": 1046248,
+      "package": "dicom3d-anatomy-male-metadata",
+      "sha256": "574feef9e1e659a644cf51a51042e8c65b6433455b95070b7ae89aa681357478"
+    },
+    "atlas/male-classified-abdomen.glb": {
+      "bytes": 8186976,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "fcf9aef7b2937d0918cf44de077d41a7341d4177804ddba4b151e66f7e1d673d"
+    },
+    "atlas/male-classified-abdomen.manifest.json": {
+      "bytes": 548145,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "0fa7d6ef30e43250af684b5bb1a35851af2119fbc110a8d01deae9a434f17c63"
+    },
+    "atlas/male-classified-body-envelope.glb": {
+      "bytes": 4901056,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "1f0b8058150282705b2cb126a93989d56b88e22e843ae22e9f2ee80fa89f64cc"
+    },
+    "atlas/male-classified-body-envelope.manifest.json": {
+      "bytes": 545521,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "8508781d869923cb78e412e603c6e22a073e5ce1ddaf0583ff5700c0c1a49da2"
+    },
+    "atlas/male-classified-cardiovascular.glb": {
+      "bytes": 12447260,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "62a5997234dc740b955acdeebc85a86f85e66ab66c7cf3b71e38398068b1c580"
+    },
+    "atlas/male-classified-cardiovascular.manifest.json": {
+      "bytes": 617798,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "9f966e1e7ec6df11bba48c7220f4786a2dd526f3a66658658c1ed87fdc6b45b3"
+    },
+    "atlas/male-classified-head-and-nervous-system.glb": {
+      "bytes": 8158240,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "6f8a5099ef3f473aadc66364d5039adcf86ea2210bb83bb191aa69b48a8519ab"
+    },
+    "atlas/male-classified-head-and-nervous-system.manifest.json": {
+      "bytes": 546070,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "b54f1b2d6344681068d136fa71195a849ac99dd1bef5e6159f60db81947030d7"
+    },
+    "atlas/male-classified-lower-limbs.glb": {
+      "bytes": 1098056,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "25bebf2119713e80c8a610649156615adecb7e53f527ed3a9571b69486ee1d94"
+    },
+    "atlas/male-classified-lower-limbs.manifest.json": {
+      "bytes": 546949,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "e3fde888f7d50809cbd40d5b596b01dee9298b808030deab73639bdf75b52656"
+    },
+    "atlas/male-classified-other.glb": {
+      "bytes": 22265572,
+      "package": "dicom3d-anatomy-male-other",
+      "sha256": "59945640cc33819fb769f828096dd3329e94341f17d1cdb45a815d34a435be55"
+    },
+    "atlas/male-classified-other.manifest.json": {
+      "bytes": 583548,
+      "package": "dicom3d-anatomy-male-other",
+      "sha256": "d646281104149d0466e83d74b94e88b9ab1f1e5861321c62c39d20c4c81eedd3"
+    },
+    "atlas/male-classified-pelvis.glb": {
+      "bytes": 18524,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "e93dd29c1b2de01e484bf9e6b4579997814bf8970a136c83a2d13374ed5c3859"
+    },
+    "atlas/male-classified-pelvis.manifest.json": {
+      "bytes": 545716,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "2eaa31e7d6d31fc3e24348ed2d06701d2ed13ad1399bdaff76dd126e930e4c04"
+    },
+    "atlas/male-classified-skeleton.glb": {
+      "bytes": 18446956,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "3cc6dee5ed12ab079bb4bdd941f336ccfd8666c249af9d26f1edcc65bae9d357"
+    },
+    "atlas/male-classified-skeleton.manifest.json": {
+      "bytes": 546784,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "d9054e73c181a7a48dc7ddb63a837191e965a0be1cdfcee1cc44928e5e8ccf0c"
+    },
+    "atlas/male-classified-thorax.glb": {
+      "bytes": 5844912,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "f13adaa345be6457c76972f6a1360106803ba8e7c5c545972f9220a1d1bf7d2f"
+    },
+    "atlas/male-classified-thorax.manifest.json": {
+      "bytes": 549309,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "de26103dd75fd344cb8d94624e32b592e4cc91e695c2a208c7b0fc23fc90ecde"
+    },
+    "atlas/male-classified-upper-limbs.glb": {
+      "bytes": 665888,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "5699b07d9501029922e6329825fc113eb1e5524321b5e3b16813d6db57c30549"
+    },
+    "atlas/male-classified-upper-limbs.manifest.json": {
+      "bytes": 546821,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "eeb0f0a537433722beb84c7ed3d35b892ebf683941f023a2fff7bd37fd74005f"
+    },
+    "atlas/male-classified-vessels.glb": {
+      "bytes": 253488,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "f8223fa5a508dc542adfc6e34844d66a1d7e8c39b23044bc79f7288242d76a2f"
+    },
+    "atlas/male-classified-vessels.manifest.json": {
+      "bytes": 545537,
+      "package": "dicom3d-anatomy-male-systems",
+      "sha256": "e41cb147cbcfa4f25a19ff3d46366921405ff8593cdf5de6f01aa060b172c2d7"
+    },
+    "atlas/male-source-table-repairs.glb": {
+      "bytes": 34340,
+      "package": "dicom3d-anatomy-male-metadata",
+      "sha256": "6f472a2e087a8cf41e930a292496b456e70de678d3d49829693ff97ea7348001"
+    },
+    "atlas/male-source-table-repairs.manifest.json": {
+      "bytes": 4457,
+      "package": "dicom3d-anatomy-male-metadata",
+      "sha256": "673638f340e7a47129044ef245b0b195b8534c07fb1508a1c22785941d23c8ff"
+    },
+    "atlas/male-source43-recoveries.glb": {
+      "bytes": 847180,
+      "package": "dicom3d-anatomy-male-metadata",
+      "sha256": "ac6dd26a50dc5a0ca8749652a4e887dc0435ef87c40a6c686cfd2ac04fdb0ad4"
+    },
+    "atlas/male-source43-recoveries.manifest.json": {
+      "bytes": 33105,
+      "package": "dicom3d-anatomy-male-metadata",
+      "sha256": "f79d218795ae4318771660af0246a595a36ec627045ee3a6aef5495766916dd1"
+    },
+    "atlas/male-unclassified-height-lower-middle.glb": {
+      "bytes": 6320112,
+      "package": "dicom3d-anatomy-male-unclassified-lower",
+      "sha256": "06e70d5ea80a0cc8053503ad6d5c2ac500f5a198c308dda2c358a2be1bbaa170"
+    },
+    "atlas/male-unclassified-height-lower-middle.manifest.json": {
+      "bytes": 574263,
+      "package": "dicom3d-anatomy-male-unclassified-lower",
+      "sha256": "26d5d0da1dc738a34750d980509690f40bbc36526bc1985ed919365863aac92d"
+    },
+    "atlas/male-unclassified-height-lower.glb": {
+      "bytes": 9281904,
+      "package": "dicom3d-anatomy-male-unclassified-lower",
+      "sha256": "ce23cd99b8b06a11aa7ebd2ca303aa826bd664072f5ec61866f2914c421565d7"
+    },
+    "atlas/male-unclassified-height-lower.manifest.json": {
+      "bytes": 577388,
+      "package": "dicom3d-anatomy-male-unclassified-lower",
+      "sha256": "a46a05ea9128bcb1edb3bf2b31ef825961644339a8f7e52a8c1f03ec89489c5a"
+    },
+    "atlas/male-unclassified-height-upper-middle.glb": {
+      "bytes": 21899124,
+      "package": "dicom3d-anatomy-male-unclassified-upper",
+      "sha256": "f4259ae51d0b5727fff170e5ff2759ffa0d03b5bae98d97d0a1f04e9645f7d96"
+    },
+    "atlas/male-unclassified-height-upper-middle.manifest.json": {
+      "bytes": 621811,
+      "package": "dicom3d-anatomy-male-unclassified-upper",
+      "sha256": "dd6c079eb2e537ac4c988edf04efa625c4d8884cacb5d87c218e4f98aafa1c13"
+    },
+    "atlas/male-unclassified-height-upper.glb": {
+      "bytes": 31591336,
+      "package": "dicom3d-anatomy-male-unclassified-upper",
+      "sha256": "4268085fe1d0fe49d874d83224827dd3c1bebaebf56c9eb9052dae6b23b07a24"
+    },
+    "atlas/male-unclassified-height-upper.manifest.json": {
+      "bytes": 710898,
+      "package": "dicom3d-anatomy-male-unclassified-upper",
+      "sha256": "db6e0e1557cf419c6a0a7fedf64460af781a6aab0a305eec7ae7cdf156e1757a"
+    },
+    "atlas/source-native.json": {
+      "bytes": 7260913,
+      "package": "dicom3d-anatomy-male-metadata",
+      "sha256": "c2c37ac15ea112c7b6cbd4aa2f641492af0f4bca945465e57c6d25c5578c356c"
+    },
+    "attribution/BODYParts3D-NOTICE.txt": {
+      "bytes": 1009,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "bab5d23320d2aaacbd72f9f5d62b082fb6319b3de434f75ad587c7e5dfdff024"
+    },
+    "demo-build-manifest.json": {
+      "bytes": 56942,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "866f0dd58acfbb34d753ed815920da1d89b5f27e71f7672b482afc3667969e44"
+    },
+    "demo/h000/NOTICE.md": {
+      "bytes": 3865,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "0dfff975e61696fd4b570e32b38e84ef4515ebb812906196169aab0818081d2a"
+    },
+    "demo/h000/ct.npy.bin": {
+      "bytes": 32972849,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "645c9ebaf383bb447e415e0a400973aabb2da50e147033fb710180fa0b179b88"
+    },
+    "demo/h000/lesion.glb": {
+      "bytes": 263976,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "0e77bfb887791614b5fcb15c614c4948ae4d48e24ab6e9fa289aa0603c66076d"
+    },
+    "demo/h000/mask.npy.bin": {
+      "bytes": 28346,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "44c55da565e520ee2d1eee25710650d23ada10bfb510c2e39e1cabb06ec0399c"
+    },
+    "demo/h000/source-binding.json": {
+      "bytes": 22129,
+      "package": "dicom3d-imaging-reference",
+      "sha256": "605073678ef244b7ebd44995d01789e79f5cb31a715c66a21d4b76b12161d73e"
+    },
+    "distribution-manifest.json": {
+      "bytes": 2174,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "cfbdab4d8c07bdffce88a7987e9d4750f6030fb62c9b3be50bd4a9ad03c8a796"
+    },
+    "female-delta/HRA-FEMALE-NOTICE.txt": {
+      "bytes": 1530,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "cf715c70da92f480733fc6930caf3222bef53767c7840f1e643607612b1a5070"
+    },
+    "female-delta/female-delta.json": {
+      "bytes": 1524,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "a7ad06851a0f87a1f91673c9b91bf2a8e674a96744028b06d655085b8415cee4"
+    },
+    "female-delta/female-reproductive-delta.glb": {
+      "bytes": 2596748,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "8902e11a7487e021ef88c73201178b00d2dfac384a4d91f9737d3ca4f8eea812"
+    },
+    "female-delta/female-reproductive-delta.manifest.json": {
+      "bytes": 2255,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "9a5b53500ac94ea36349d1dd6f9c9408d06709bd4ecab1f74df0840126dfd1b7"
+    },
+    "female-delta/female-source-complete-delta.glb": {
+      "bytes": 42118492,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "cfb90ccced3bfca14073ac4f083d90b5336ca0202a9bf143b2ed2c23458fa9bd"
+    },
+    "female-delta/female-source-complete-delta.manifest.json": {
+      "bytes": 25380,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "f60c62156efee33873063c118ec31f59e1d61db7563d44d32c53103e2f43a54f"
+    },
+    "female-delta/female-source-native.json": {
+      "bytes": 960589,
+      "package": "dicom3d-anatomy-female",
+      "sha256": "b13fdc584e8fbef5cf370a80003a28efaa9bb0ee050e30edf4955dcf38e86895"
+    },
+    "index.html": {
+      "bytes": 1358,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "9af552d4b09e6729b7580600644208e8b9acdf3db4714d8c102790fec0779d85"
+    },
+    "reference.html": {
+      "bytes": 1358,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "9af552d4b09e6729b7580600644208e8b9acdf3db4714d8c102790fec0779d85"
+    },
+    "reference/BODYParts3D-NOTICE.txt": {
+      "bytes": 1009,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "bab5d23320d2aaacbd72f9f5d62b082fb6319b3de434f75ad587c7e5dfdff024"
+    },
+    "third-party/alpha-runtime-NOTICE.txt": {
+      "bytes": 2779,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "0b434609064a691d251e03567e74ba0747d66d396bf9076742309bcc95f4aba4"
+    },
+    "third-party/alpha/babel-runtime-7.29.7-LICENSE.txt": {
+      "bytes": 1106,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+    },
+    "third-party/alpha/base64-js-1.5.1-LICENSE.txt": {
+      "bytes": 1081,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "5b37224c080cdcc97c871ada971c224e9926370fe74f11b539aa1cf9f3b1aca1"
+    },
+    "third-party/alpha/buffer-6.0.3-LICENSE.txt": {
+      "bytes": 1106,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "06bafa45fdad2579ba0e43b0c9b2c6290287c99c4203c300254a462b38a307f6"
+    },
+    "third-party/alpha/ieee754-1.2.1-LICENSE.txt": {
+      "bytes": 1465,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "18d45466ba3253deae04667e267a91ea8de8548f18c1125264d1c9db28194cc1"
+    },
+    "third-party/alpha/its-fine-2.0.0-LICENSE.txt": {
+      "bytes": 1072,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "643123eeb38f154d93cb8323e1289a648d3f343b411a9340453c010e325d0c82"
+    },
+    "third-party/alpha/react-LICENSE.txt": {
+      "bytes": 1088,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "third-party/alpha/react-dom-LICENSE.txt": {
+      "bytes": 1088,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "third-party/alpha/react-three-fiber-LICENSE.txt": {
+      "bytes": 1072,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "9c35b5de7b7493a707fffe4eb23bd2f7f449153c1911f7c6eefb4e591fd5349a"
+    },
+    "third-party/alpha/react-use-measure-2.1.7-LICENSE.txt": {
+      "bytes": 1072,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "9c35b5de7b7493a707fffe4eb23bd2f7f449153c1911f7c6eefb4e591fd5349a"
+    },
+    "third-party/alpha/rolldown-1.2.13-LICENSE.txt": {
+      "bytes": 1302,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+    },
+    "third-party/alpha/rolldown-1.2.13-THIRD-PARTY-LICENSE.txt": {
+      "bytes": 2209,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c"
+    },
+    "third-party/alpha/rolldown-1.2.18-LICENSE.txt": {
+      "bytes": 1302,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+    },
+    "third-party/alpha/rolldown-1.2.18-THIRD-PARTY-LICENSE.txt": {
+      "bytes": 2209,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c"
+    },
+    "third-party/alpha/scheduler-0.27.0-LICENSE.txt": {
+      "bytes": 1088,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "third-party/alpha/suspend-react-0.1.3-LICENSE.txt": {
+      "bytes": 1070,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "997e79b828d8b85d6f18730c8dbf58074811360a199506bd84e1263e17c227a2"
+    },
+    "third-party/alpha/three-LICENSE.txt": {
+      "bytes": 1081,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    "third-party/alpha/use-sync-external-store-1.6.0-LICENSE.txt": {
+      "bytes": 1088,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "third-party/alpha/vite-8.2.4-LICENSE.txt": {
+      "bytes": 112425,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "387dd7baa307083401a27c58c362c30832f5ba1dba84f10cc22c33401523f45c"
+    },
+    "third-party/alpha/vite-8.3.7-LICENSE.txt": {
+      "bytes": 98196,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "a22152baa1aef74402443008e767e7c689a524c0909d19b0431d97f5ab066a13"
+    },
+    "third-party/alpha/zustand-5.0.14-LICENSE.txt": {
+      "bytes": 1070,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "c1e6e266563517467b1bf874817d23e426f3149252bd7d42758cd697514b8417"
+    },
+    "third-party/babylon-lite-1.32.0-LICENSE.txt": {
+      "bytes": 11558,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    "third-party/babylon-lite-1.32.0-NOTICE.txt": {
+      "bytes": 24172,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "d9e24e1a24640764b396988e72c03bfc55b3a846dba597c2b12c54f24c1d8d2a"
+    },
+    "third-party/rolldown-1.2.12-LICENSE.txt": {
+      "bytes": 1327,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "ee8d372d68008666f5440b5796ba69a136fd0e20367a12a6da46d5d7f2c801b2"
+    },
+    "third-party/rolldown-1.2.12-THIRD-PARTY-LICENSE.txt": {
+      "bytes": 2241,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "fcbd1211cdcf5f0672c625bf4ba9ef099d843173cee052c72b47846432241a92"
+    },
+    "third-party/vite-8.3.0-CORE-LICENSE.txt": {
+      "bytes": 1186,
+      "package": "dicom3d-viewer-runtime",
+      "sha256": "309321f40d1897c40532885dd686e7ba884c499f8fde3954740e10e4e1d16fab"
+    }
+  },
+  "schema": "dicom3d-ipm-assets/v1",
+  "version": "0.8.5"
+}

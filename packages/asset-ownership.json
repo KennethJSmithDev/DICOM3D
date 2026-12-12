@@ -1,0 +1,909 @@
+{
+    "schema":  "dicom3d-ipm-asset-ownership/v1",
+    "version":  "0.8.5",
+    "sourceContract":  "v0.8.0 module.xml FileCopy set",
+    "files":  {
+                  "LICENSE":  {
+                                  "target":  "{$cspdir}dicom3d/LICENSE",
+                                  "relativeTarget":  "LICENSE",
+                                  "package":  "dicom3d-viewer-runtime",
+                                  "bytes":  11560,
+                                  "sha256":  "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+                              },
+                  "NOTICE":  {
+                                 "target":  "{$cspdir}dicom3d/NOTICE",
+                                 "relativeTarget":  "NOTICE",
+                                 "package":  "dicom3d-viewer-runtime",
+                                 "bytes":  753,
+                                 "sha256":  "284e3151e46ae17b1dbd10fbeec2c947a6b93b088650f2929d859be21b717c7d"
+                             },
+                  "public/assets/CRL-SOURCE-NOTICE-CZLTcZw-.txt":  {
+                                                                       "target":  "{$cspdir}dicom3d/assets/CRL-SOURCE-NOTICE-CZLTcZw-.txt",
+                                                                       "relativeTarget":  "assets/CRL-SOURCE-NOTICE-CZLTcZw-.txt",
+                                                                       "package":  "dicom3d-viewer-runtime",
+                                                                       "bytes":  2404,
+                                                                       "sha256":  "90a061354400068f23b2c89b36dc86610071d5de83d30ca96fcc65de8231283a"
+                                                                   },
+                  "public/assets/EpicSandboxPanel-RFQ0k4km.js":  {
+                                                                     "target":  "{$cspdir}dicom3d/assets/EpicSandboxPanel-RFQ0k4km.js",
+                                                                     "relativeTarget":  "assets/EpicSandboxPanel-RFQ0k4km.js",
+                                                                     "package":  "dicom3d-viewer-runtime",
+                                                                     "bytes":  13216,
+                                                                     "sha256":  "82f1c12c260349725ac77128cdca8f7acb0c255cb1957f76b47e5c9eac7fae20"
+                                                                 },
+                  "public/assets/FetalBrainExplorer-Bu4wnhMR.css":  {
+                                                                        "target":  "{$cspdir}dicom3d/assets/FetalBrainExplorer-Bu4wnhMR.css",
+                                                                        "relativeTarget":  "assets/FetalBrainExplorer-Bu4wnhMR.css",
+                                                                        "package":  "dicom3d-viewer-runtime",
+                                                                        "bytes":  1817,
+                                                                        "sha256":  "7f660f50a03b0501a957be6f449ee083b4f0930610ef1a726a587883f0cf1558"
+                                                                    },
+                  "public/assets/FetalBrainExplorer-DDhVJDeu.js":  {
+                                                                       "target":  "{$cspdir}dicom3d/assets/FetalBrainExplorer-DDhVJDeu.js",
+                                                                       "relativeTarget":  "assets/FetalBrainExplorer-DDhVJDeu.js",
+                                                                       "package":  "dicom3d-viewer-runtime",
+                                                                       "bytes":  8145,
+                                                                       "sha256":  "eb9b5bf4c110ea2bd3086bab81569bf1f6ec3da7d72ae3850da86616cb655057"
+                                                                   },
+                  "public/assets/FetalTissueSurface-DXRbgbjg.css":  {
+                                                                        "target":  "{$cspdir}dicom3d/assets/FetalTissueSurface-DXRbgbjg.css",
+                                                                        "relativeTarget":  "assets/FetalTissueSurface-DXRbgbjg.css",
+                                                                        "package":  "dicom3d-viewer-runtime",
+                                                                        "bytes":  476,
+                                                                        "sha256":  "28736c5675b524c046e65936cca49b60aa18aef74c102718da996c75edbbbf01"
+                                                                    },
+                  "public/assets/FetalTissueSurface-QHOkMdhR.js":  {
+                                                                       "target":  "{$cspdir}dicom3d/assets/FetalTissueSurface-QHOkMdhR.js",
+                                                                       "relativeTarget":  "assets/FetalTissueSurface-QHOkMdhR.js",
+                                                                       "package":  "dicom3d-viewer-runtime",
+                                                                       "bytes":  9046,
+                                                                       "sha256":  "8298caf9fafd5ebdb56a42ea177a38150841973e9f2fb522b23e53d41243b5c9"
+                                                                   },
+                  "public/assets/MyomaExplorer-7AVCLQl1.css":  {
+                                                                   "target":  "{$cspdir}dicom3d/assets/MyomaExplorer-7AVCLQl1.css",
+                                                                   "relativeTarget":  "assets/MyomaExplorer-7AVCLQl1.css",
+                                                                   "package":  "dicom3d-viewer-runtime",
+                                                                   "bytes":  1115,
+                                                                   "sha256":  "8eb34f6ef857f618d31ba178fc75c61d9b2a74064ce1e9ccd1edef5d2e7d2585"
+                                                               },
+                  "public/assets/MyomaExplorer-DpYg3CgN.js":  {
+                                                                  "target":  "{$cspdir}dicom3d/assets/MyomaExplorer-DpYg3CgN.js",
+                                                                  "relativeTarget":  "assets/MyomaExplorer-DpYg3CgN.js",
+                                                                  "package":  "dicom3d-viewer-runtime",
+                                                                  "bytes":  12055,
+                                                                  "sha256":  "12f00d3d28b3021f85066c75009a54986da5136a7fd3bfe692392a43cd7d7592"
+                                                              },
+                  "public/assets/PlacentaReference-B16P0217.js":  {
+                                                                      "target":  "{$cspdir}dicom3d/assets/PlacentaReference-B16P0217.js",
+                                                                      "relativeTarget":  "assets/PlacentaReference-B16P0217.js",
+                                                                      "package":  "dicom3d-viewer-runtime",
+                                                                      "bytes":  7998,
+                                                                      "sha256":  "1af7fa51e70f1e829e8ef9c8e238346efdb757dcdc84abc7195f31b4f7da3291"
+                                                                  },
+                  "public/assets/PlacentaReference-Ciq5Jvss.css":  {
+                                                                       "target":  "{$cspdir}dicom3d/assets/PlacentaReference-Ciq5Jvss.css",
+                                                                       "relativeTarget":  "assets/PlacentaReference-Ciq5Jvss.css",
+                                                                       "package":  "dicom3d-viewer-runtime",
+                                                                       "bytes":  1117,
+                                                                       "sha256":  "0c15623eb4ac515b7dabca0bc83b51ae4f94bfe36beed53ec878a7d97e93a0c8"
+                                                                   },
+                  "public/assets/SmartSyntheticPanel-CGLPmdpr.js":  {
+                                                                        "target":  "{$cspdir}dicom3d/assets/SmartSyntheticPanel-CGLPmdpr.js",
+                                                                        "relativeTarget":  "assets/SmartSyntheticPanel-CGLPmdpr.js",
+                                                                        "package":  "dicom3d-viewer-runtime",
+                                                                        "bytes":  22245,
+                                                                        "sha256":  "cabb0c93aa98bce0524f8a7e34887a8df0f1a67c51bf1c81654771a05c3a09fb"
+                                                                    },
+                  "public/assets/T2WAtlas_labelkey-tissue-CRUwLVvO.txt":  {
+                                                                              "target":  "{$cspdir}dicom3d/assets/T2WAtlas_labelkey-tissue-CRUwLVvO.txt",
+                                                                              "relativeTarget":  "assets/T2WAtlas_labelkey-tissue-CRUwLVvO.txt",
+                                                                              "package":  "dicom3d-viewer-runtime",
+                                                                              "bytes":  2591,
+                                                                              "sha256":  "678f7df75ba0d594aaf17eaf49897daf063a2ac2711886feb1b012fb5df3a323"
+                                                                          },
+                  "public/assets/UMD-NOTICE-Cx_-idnK.txt":  {
+                                                                "target":  "{$cspdir}dicom3d/assets/UMD-NOTICE-Cx_-idnK.txt",
+                                                                "relativeTarget":  "assets/UMD-NOTICE-Cx_-idnK.txt",
+                                                                "package":  "dicom3d-viewer-runtime",
+                                                                "bytes":  843,
+                                                                "sha256":  "2036bfa87736e4fbf11beae3225d144558b505ffe58723f7bfef0f39afb7ca51"
+                                                            },
+                  "public/assets/UMD_221129_001_seg.nii-dpi5Qs1q.gz":  {
+                                                                           "target":  "{$cspdir}dicom3d/assets/UMD_221129_001_seg.nii-dpi5Qs1q.gz",
+                                                                           "relativeTarget":  "assets/UMD_221129_001_seg.nii-dpi5Qs1q.gz",
+                                                                           "package":  "dicom3d-imaging-reference",
+                                                                           "bytes":  22332,
+                                                                           "sha256":  "779f34c85bd1cf3e32e5e700db559cb13f5427cfe8623a3c24a115551da5b573"
+                                                                       },
+                  "public/assets/UMD_221129_001_t2.nii-CytkCKDv.gz":  {
+                                                                          "target":  "{$cspdir}dicom3d/assets/UMD_221129_001_t2.nii-CytkCKDv.gz",
+                                                                          "relativeTarget":  "assets/UMD_221129_001_t2.nii-CytkCKDv.gz",
+                                                                          "package":  "dicom3d-imaging-reference",
+                                                                          "bytes":  7117826,
+                                                                          "sha256":  "1b120daa7e86e8bffda8017007aa2363005cd9ba5d5462bf63e772b2a0e4bae1"
+                                                                      },
+                  "public/assets/UmdUterusReference-CpBDIDpE.js":  {
+                                                                       "target":  "{$cspdir}dicom3d/assets/UmdUterusReference-CpBDIDpE.js",
+                                                                       "relativeTarget":  "assets/UmdUterusReference-CpBDIDpE.js",
+                                                                       "package":  "dicom3d-viewer-runtime",
+                                                                       "bytes":  2233,
+                                                                       "sha256":  "b4fdaca3257c1096d91683ec1943328aeba1da0b9639530625414c24f551eae4"
+                                                                   },
+                  "public/assets/__vite-browser-external-BtIiOxWW.js":  {
+                                                                            "target":  "{$cspdir}dicom3d/assets/__vite-browser-external-BtIiOxWW.js",
+                                                                            "relativeTarget":  "assets/__vite-browser-external-BtIiOxWW.js",
+                                                                            "package":  "dicom3d-viewer-runtime",
+                                                                            "bytes":  113,
+                                                                            "sha256":  "2679ef840ec23659b0fa4c5d5cefe4878d00fa69bd73faa41b66c788cb98bfcb"
+                                                                        },
+                  "public/assets/atlas-gpu-_zASOIh0.js":  {
+                                                              "target":  "{$cspdir}dicom3d/assets/atlas-gpu-_zASOIh0.js",
+                                                              "relativeTarget":  "assets/atlas-gpu-_zASOIh0.js",
+                                                              "package":  "dicom3d-viewer-runtime",
+                                                              "bytes":  17415,
+                                                              "sha256":  "898cc4c92da858bc34452926b94a0f9fa71f2f19e11e653a1e8be2206102c5a2"
+                                                          },
+                  "public/assets/carnegie-stage20-LH1Cwx0s.glb":  {
+                                                                      "target":  "{$cspdir}dicom3d/assets/carnegie-stage20-LH1Cwx0s.glb",
+                                                                      "relativeTarget":  "assets/carnegie-stage20-LH1Cwx0s.glb",
+                                                                      "package":  "dicom3d-anatomy-female",
+                                                                      "bytes":  8693412,
+                                                                      "sha256":  "db01df5a04b16fe6fa175d1e3605d883a0ab5cb8113592e96b6b8fc0bb58a6dc"
+                                                                  },
+                  "public/assets/ct-spatial-DBQBJiet.js":  {
+                                                               "target":  "{$cspdir}dicom3d/assets/ct-spatial-DBQBJiet.js",
+                                                               "relativeTarget":  "assets/ct-spatial-DBQBJiet.js",
+                                                               "package":  "dicom3d-viewer-runtime",
+                                                               "bytes":  1512,
+                                                               "sha256":  "d3237fdd2abfdbf1c46e32612a44d351d4061418b3a9dd40d0bef5cb922e9dd2"
+                                                           },
+                  "public/assets/fetal-brain-DKMBGb3-.js":  {
+                                                                "target":  "{$cspdir}dicom3d/assets/fetal-brain-DKMBGb3-.js",
+                                                                "relativeTarget":  "assets/fetal-brain-DKMBGb3-.js",
+                                                                "package":  "dicom3d-viewer-runtime",
+                                                                "bytes":  4352,
+                                                                "sha256":  "1f286da22ea9b7b83a23272daed0ef6f7db6ece169a504c50f654101b96bed83"
+                                                            },
+                  "public/assets/fetus-in-uterus-BW8kn3SM.png":  {
+                                                                     "target":  "{$cspdir}dicom3d/assets/fetus-in-uterus-BW8kn3SM.png",
+                                                                     "relativeTarget":  "assets/fetus-in-uterus-BW8kn3SM.png",
+                                                                     "package":  "dicom3d-anatomy-female",
+                                                                     "bytes":  182835,
+                                                                     "sha256":  "a079aa76aa413be67d189fbbc9a930286742668c50d32f45be51264946c27cf3"
+                                                                 },
+                  "public/assets/fhir-readonly-openapi-BuH2hvaV.js":  {
+                                                                          "target":  "{$cspdir}dicom3d/assets/fhir-readonly-openapi-BuH2hvaV.js",
+                                                                          "relativeTarget":  "assets/fhir-readonly-openapi-BuH2hvaV.js",
+                                                                          "package":  "dicom3d-viewer-runtime",
+                                                                          "bytes":  3859,
+                                                                          "sha256":  "005bb20589798aec04047e3f8962b7490cca93149dc3a89c47c39191436e3415"
+                                                                      },
+                  "public/assets/fibroid-j8W9rm3I.jpg":  {
+                                                             "target":  "{$cspdir}dicom3d/assets/fibroid-j8W9rm3I.jpg",
+                                                             "relativeTarget":  "assets/fibroid-j8W9rm3I.jpg",
+                                                             "package":  "dicom3d-imaging-reference",
+                                                             "bytes":  722530,
+                                                             "sha256":  "95b10c2e1e16c5a92721c157f54144ac0150ae2c3e8593972a60393de7bab03c"
+                                                         },
+                  "public/assets/hra-full-term-DYO0M0Bj.glb":  {
+                                                                   "target":  "{$cspdir}dicom3d/assets/hra-full-term-DYO0M0Bj.glb",
+                                                                   "relativeTarget":  "assets/hra-full-term-DYO0M0Bj.glb",
+                                                                   "package":  "dicom3d-anatomy-female",
+                                                                   "bytes":  4918168,
+                                                                   "sha256":  "972ced14fda2e34dbba62af285345c72d56ae28885be6b38398db2bff775587f"
+                                                               },
+                  "public/assets/index-DTFNjcHd.css":  {
+                                                           "target":  "{$cspdir}dicom3d/assets/index-DTFNjcHd.css",
+                                                           "relativeTarget":  "assets/index-DTFNjcHd.css",
+                                                           "package":  "dicom3d-viewer-runtime",
+                                                           "bytes":  27839,
+                                                           "sha256":  "ee381c0b34ad7977b3c11ab14c987d19923cdd95a8fa47ecb238aa0c8097749a"
+                                                       },
+                  "public/assets/index-PXLrh3SV.js":  {
+                                                          "target":  "{$cspdir}dicom3d/assets/index-PXLrh3SV.js",
+                                                          "relativeTarget":  "assets/index-PXLrh3SV.js",
+                                                          "package":  "dicom3d-viewer-runtime",
+                                                          "bytes":  2067132,
+                                                          "sha256":  "4d629d83fc78733f8ef80ee8ba858557b0b78c290683fd10733a06cd9336784d"
+                                                      },
+                  "public/assets/jsx-runtime-MZURdZre.js":  {
+                                                                "target":  "{$cspdir}dicom3d/assets/jsx-runtime-MZURdZre.js",
+                                                                "relativeTarget":  "assets/jsx-runtime-MZURdZre.js",
+                                                                "package":  "dicom3d-viewer-runtime",
+                                                                "bytes":  8567,
+                                                                "sha256":  "66faf4691e35525cdcf6dcf7420b167664633837f787ddcde86bceca0237ace2"
+                                                            },
+                  "public/assets/native-study-B5vLP6PN.js":  {
+                                                                 "target":  "{$cspdir}dicom3d/assets/native-study-B5vLP6PN.js",
+                                                                 "relativeTarget":  "assets/native-study-B5vLP6PN.js",
+                                                                 "package":  "dicom3d-viewer-runtime",
+                                                                 "bytes":  67446,
+                                                                 "sha256":  "199037057cab9367bfb2ac6dc9a1c33bc0680b741d6efcdec8248be25ecb7782"
+                                                             },
+                  "public/assets/native-study-runtime-CWngpZp5.wasm":  {
+                                                                           "target":  "{$cspdir}dicom3d/assets/native-study-runtime-CWngpZp5.wasm",
+                                                                           "relativeTarget":  "assets/native-study-runtime-CWngpZp5.wasm",
+                                                                           "package":  "dicom3d-viewer-runtime",
+                                                                           "bytes":  127378,
+                                                                           "sha256":  "99d8be883c016564d49b84bb3c13c3768406934970429207ad0b84f6a402eb1a"
+                                                                       },
+                  "public/assets/nrx-reference-worker-BVTUSoQr.js":  {
+                                                                         "target":  "{$cspdir}dicom3d/assets/nrx-reference-worker-BVTUSoQr.js",
+                                                                         "relativeTarget":  "assets/nrx-reference-worker-BVTUSoQr.js",
+                                                                         "package":  "dicom3d-viewer-runtime",
+                                                                         "bytes":  1418,
+                                                                         "sha256":  "9245682fced5479b3c02b22ea69b357e4593a83ed222213473c33cdc842854f2"
+                                                                     },
+                  "public/assets/nrx-runtime-7TkXZuTP.wasm":  {
+                                                                  "target":  "{$cspdir}dicom3d/assets/nrx-runtime-7TkXZuTP.wasm",
+                                                                  "relativeTarget":  "assets/nrx-runtime-7TkXZuTP.wasm",
+                                                                  "package":  "dicom3d-viewer-runtime",
+                                                                  "bytes":  69914,
+                                                                  "sha256":  "ed4e5444ec1374168fd2f9e7866b8790d0e82372acaaa1cea864419e0749227a"
+                                                              },
+                  "public/assets/nrx-surface-DMKL5EHT.js":  {
+                                                                "target":  "{$cspdir}dicom3d/assets/nrx-surface-DMKL5EHT.js",
+                                                                "relativeTarget":  "assets/nrx-surface-DMKL5EHT.js",
+                                                                "package":  "dicom3d-viewer-runtime",
+                                                                "bytes":  3772,
+                                                                "sha256":  "265ba69e11cb2a4669feec6ea217f50332cc14b10f18194059cb450a6fbcbd52"
+                                                            },
+                  "public/assets/nrx-worker-BO_EnPT5.js":  {
+                                                               "target":  "{$cspdir}dicom3d/assets/nrx-worker-BO_EnPT5.js",
+                                                               "relativeTarget":  "assets/nrx-worker-BO_EnPT5.js",
+                                                               "package":  "dicom3d-viewer-runtime",
+                                                               "bytes":  12811,
+                                                               "sha256":  "beb1b17c110d115f6ae31b34a699efe5bbe99fcd53b879e09b2578d8c868e908"
+                                                           },
+                  "public/assets/public-asset-cache-BFw2mW6w.js":  {
+                                                                       "target":  "{$cspdir}dicom3d/assets/public-asset-cache-BFw2mW6w.js",
+                                                                       "relativeTarget":  "assets/public-asset-cache-BFw2mW6w.js",
+                                                                       "package":  "dicom3d-viewer-runtime",
+                                                                       "bytes":  2936,
+                                                                       "sha256":  "c7978615ec3a0645fd9fc0909158d01bc367f1ad8b636398df5372cfc4bdefda"
+                                                                   },
+                  "public/assets/scene-ownership-tzOAqvYl.js":  {
+                                                                    "target":  "{$cspdir}dicom3d/assets/scene-ownership-tzOAqvYl.js",
+                                                                    "relativeTarget":  "assets/scene-ownership-tzOAqvYl.js",
+                                                                    "package":  "dicom3d-viewer-runtime",
+                                                                    "bytes":  45516,
+                                                                    "sha256":  "8905b09beda0f10fe5b6cf31c7fc98151cfb6ce306c66d9c744597ba480dbe25"
+                                                                },
+                  "public/assets/smart-pkce-DMglXBAK.js":  {
+                                                               "target":  "{$cspdir}dicom3d/assets/smart-pkce-DMglXBAK.js",
+                                                               "relativeTarget":  "assets/smart-pkce-DMglXBAK.js",
+                                                               "package":  "dicom3d-viewer-runtime",
+                                                               "bytes":  602,
+                                                               "sha256":  "2bd3359d7df16db65123088a7f02a503b16625f9840676b3ae902739cf9fb665"
+                                                           },
+                  "public/assets/t2w_GA22_atlas.nii-DaiIkpwY.gz":  {
+                                                                       "target":  "{$cspdir}dicom3d/assets/t2w_GA22_atlas.nii-DaiIkpwY.gz",
+                                                                       "relativeTarget":  "assets/t2w_GA22_atlas.nii-DaiIkpwY.gz",
+                                                                       "package":  "dicom3d-imaging-reference",
+                                                                       "bytes":  675662,
+                                                                       "sha256":  "506d9cd61a3d5ee816283ae87945b4d466171e4e1ee50ba0a11fd2c7a6291ad1"
+                                                                   },
+                  "public/assets/t2w_GA22_tissue.nii-xLUyaiAu.gz":  {
+                                                                        "target":  "{$cspdir}dicom3d/assets/t2w_GA22_tissue.nii-xLUyaiAu.gz",
+                                                                        "relativeTarget":  "assets/t2w_GA22_tissue.nii-xLUyaiAu.gz",
+                                                                        "package":  "dicom3d-imaging-reference",
+                                                                        "bytes":  43301,
+                                                                        "sha256":  "dbcf9a93669a4942f995d9e2e20ad68c4d5e995cbfa489ced7d06186cb3aecac"
+                                                                    },
+                  "public/assets/three.core-rb3tnkwe.js":  {
+                                                               "target":  "{$cspdir}dicom3d/assets/three.core-rb3tnkwe.js",
+                                                               "relativeTarget":  "assets/three.core-rb3tnkwe.js",
+                                                               "package":  "dicom3d-viewer-runtime",
+                                                               "bytes":  369741,
+                                                               "sha256":  "b32694773558b66f75bb8b2b5f125d0e9214ee6acc0caa55d7608471e62f705f"
+                                                           },
+                  "public/assets/twins-CeG7HLgi.jpg":  {
+                                                           "target":  "{$cspdir}dicom3d/assets/twins-CeG7HLgi.jpg",
+                                                           "relativeTarget":  "assets/twins-CeG7HLgi.jpg",
+                                                           "package":  "dicom3d-imaging-reference",
+                                                           "bytes":  633942,
+                                                           "sha256":  "8b534c82a9b49fb19d642cb873a7fbb6c8d5df7aa67c5b7439e30ba4cc776892"
+                                                       },
+                  "prototypes/alpha/three-prototype/expanded-atlas/LICENSE.md":  {
+                                                                                     "target":  "{$cspdir}dicom3d/atlas/LICENSE.md",
+                                                                                     "relativeTarget":  "atlas/LICENSE.md",
+                                                                                     "package":  "dicom3d-anatomy-male-metadata",
+                                                                                     "bytes":  1009,
+                                                                                     "sha256":  "bab5d23320d2aaacbd72f9f5d62b082fb6319b3de434f75ad587c7e5dfdff024"
+                                                                                 },
+                  "prototypes/alpha/three-prototype/expanded-atlas/index.json":  {
+                                                                                     "target":  "{$cspdir}dicom3d/atlas/index.json",
+                                                                                     "relativeTarget":  "atlas/index.json",
+                                                                                     "package":  "dicom3d-anatomy-male-metadata",
+                                                                                     "bytes":  1046248,
+                                                                                     "sha256":  "574feef9e1e659a644cf51a51042e8c65b6433455b95070b7ae89aa681357478"
+                                                                                 },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-abdomen.glb":  {
+                                                                                                      "target":  "{$cspdir}dicom3d/atlas/male-classified-abdomen.glb",
+                                                                                                      "relativeTarget":  "atlas/male-classified-abdomen.glb",
+                                                                                                      "package":  "dicom3d-anatomy-male-systems",
+                                                                                                      "bytes":  8186976,
+                                                                                                      "sha256":  "fcf9aef7b2937d0918cf44de077d41a7341d4177804ddba4b151e66f7e1d673d"
+                                                                                                  },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-abdomen.manifest.json":  {
+                                                                                                                "target":  "{$cspdir}dicom3d/atlas/male-classified-abdomen.manifest.json",
+                                                                                                                "relativeTarget":  "atlas/male-classified-abdomen.manifest.json",
+                                                                                                                "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                "bytes":  548145,
+                                                                                                                "sha256":  "0fa7d6ef30e43250af684b5bb1a35851af2119fbc110a8d01deae9a434f17c63"
+                                                                                                            },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-body-envelope.glb":  {
+                                                                                                            "target":  "{$cspdir}dicom3d/atlas/male-classified-body-envelope.glb",
+                                                                                                            "relativeTarget":  "atlas/male-classified-body-envelope.glb",
+                                                                                                            "package":  "dicom3d-anatomy-male-systems",
+                                                                                                            "bytes":  4901056,
+                                                                                                            "sha256":  "1f0b8058150282705b2cb126a93989d56b88e22e843ae22e9f2ee80fa89f64cc"
+                                                                                                        },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-body-envelope.manifest.json":  {
+                                                                                                                      "target":  "{$cspdir}dicom3d/atlas/male-classified-body-envelope.manifest.json",
+                                                                                                                      "relativeTarget":  "atlas/male-classified-body-envelope.manifest.json",
+                                                                                                                      "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                      "bytes":  545521,
+                                                                                                                      "sha256":  "8508781d869923cb78e412e603c6e22a073e5ce1ddaf0583ff5700c0c1a49da2"
+                                                                                                                  },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-cardiovascular.glb":  {
+                                                                                                             "target":  "{$cspdir}dicom3d/atlas/male-classified-cardiovascular.glb",
+                                                                                                             "relativeTarget":  "atlas/male-classified-cardiovascular.glb",
+                                                                                                             "package":  "dicom3d-anatomy-male-systems",
+                                                                                                             "bytes":  12447260,
+                                                                                                             "sha256":  "62a5997234dc740b955acdeebc85a86f85e66ab66c7cf3b71e38398068b1c580"
+                                                                                                         },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-cardiovascular.manifest.json":  {
+                                                                                                                       "target":  "{$cspdir}dicom3d/atlas/male-classified-cardiovascular.manifest.json",
+                                                                                                                       "relativeTarget":  "atlas/male-classified-cardiovascular.manifest.json",
+                                                                                                                       "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                       "bytes":  617798,
+                                                                                                                       "sha256":  "9f966e1e7ec6df11bba48c7220f4786a2dd526f3a66658658c1ed87fdc6b45b3"
+                                                                                                                   },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-head-and-nervous-system.glb":  {
+                                                                                                                      "target":  "{$cspdir}dicom3d/atlas/male-classified-head-and-nervous-system.glb",
+                                                                                                                      "relativeTarget":  "atlas/male-classified-head-and-nervous-system.glb",
+                                                                                                                      "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                      "bytes":  8158240,
+                                                                                                                      "sha256":  "6f8a5099ef3f473aadc66364d5039adcf86ea2210bb83bb191aa69b48a8519ab"
+                                                                                                                  },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-head-and-nervous-system.manifest.json":  {
+                                                                                                                                "target":  "{$cspdir}dicom3d/atlas/male-classified-head-and-nervous-system.manifest.json",
+                                                                                                                                "relativeTarget":  "atlas/male-classified-head-and-nervous-system.manifest.json",
+                                                                                                                                "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                                "bytes":  546070,
+                                                                                                                                "sha256":  "b54f1b2d6344681068d136fa71195a849ac99dd1bef5e6159f60db81947030d7"
+                                                                                                                            },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-lower-limbs.glb":  {
+                                                                                                          "target":  "{$cspdir}dicom3d/atlas/male-classified-lower-limbs.glb",
+                                                                                                          "relativeTarget":  "atlas/male-classified-lower-limbs.glb",
+                                                                                                          "package":  "dicom3d-anatomy-male-systems",
+                                                                                                          "bytes":  1098056,
+                                                                                                          "sha256":  "25bebf2119713e80c8a610649156615adecb7e53f527ed3a9571b69486ee1d94"
+                                                                                                      },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-lower-limbs.manifest.json":  {
+                                                                                                                    "target":  "{$cspdir}dicom3d/atlas/male-classified-lower-limbs.manifest.json",
+                                                                                                                    "relativeTarget":  "atlas/male-classified-lower-limbs.manifest.json",
+                                                                                                                    "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                    "bytes":  546949,
+                                                                                                                    "sha256":  "e3fde888f7d50809cbd40d5b596b01dee9298b808030deab73639bdf75b52656"
+                                                                                                                },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-other.glb":  {
+                                                                                                    "target":  "{$cspdir}dicom3d/atlas/male-classified-other.glb",
+                                                                                                    "relativeTarget":  "atlas/male-classified-other.glb",
+                                                                                                    "package":  "dicom3d-anatomy-male-other",
+                                                                                                    "bytes":  22265572,
+                                                                                                    "sha256":  "59945640cc33819fb769f828096dd3329e94341f17d1cdb45a815d34a435be55"
+                                                                                                },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-other.manifest.json":  {
+                                                                                                              "target":  "{$cspdir}dicom3d/atlas/male-classified-other.manifest.json",
+                                                                                                              "relativeTarget":  "atlas/male-classified-other.manifest.json",
+                                                                                                              "package":  "dicom3d-anatomy-male-other",
+                                                                                                              "bytes":  583548,
+                                                                                                              "sha256":  "d646281104149d0466e83d74b94e88b9ab1f1e5861321c62c39d20c4c81eedd3"
+                                                                                                          },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-pelvis.glb":  {
+                                                                                                     "target":  "{$cspdir}dicom3d/atlas/male-classified-pelvis.glb",
+                                                                                                     "relativeTarget":  "atlas/male-classified-pelvis.glb",
+                                                                                                     "package":  "dicom3d-anatomy-male-systems",
+                                                                                                     "bytes":  18524,
+                                                                                                     "sha256":  "e93dd29c1b2de01e484bf9e6b4579997814bf8970a136c83a2d13374ed5c3859"
+                                                                                                 },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-pelvis.manifest.json":  {
+                                                                                                               "target":  "{$cspdir}dicom3d/atlas/male-classified-pelvis.manifest.json",
+                                                                                                               "relativeTarget":  "atlas/male-classified-pelvis.manifest.json",
+                                                                                                               "package":  "dicom3d-anatomy-male-systems",
+                                                                                                               "bytes":  545716,
+                                                                                                               "sha256":  "2eaa31e7d6d31fc3e24348ed2d06701d2ed13ad1399bdaff76dd126e930e4c04"
+                                                                                                           },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-skeleton.glb":  {
+                                                                                                       "target":  "{$cspdir}dicom3d/atlas/male-classified-skeleton.glb",
+                                                                                                       "relativeTarget":  "atlas/male-classified-skeleton.glb",
+                                                                                                       "package":  "dicom3d-anatomy-male-systems",
+                                                                                                       "bytes":  18446956,
+                                                                                                       "sha256":  "3cc6dee5ed12ab079bb4bdd941f336ccfd8666c249af9d26f1edcc65bae9d357"
+                                                                                                   },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-skeleton.manifest.json":  {
+                                                                                                                 "target":  "{$cspdir}dicom3d/atlas/male-classified-skeleton.manifest.json",
+                                                                                                                 "relativeTarget":  "atlas/male-classified-skeleton.manifest.json",
+                                                                                                                 "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                 "bytes":  546784,
+                                                                                                                 "sha256":  "d9054e73c181a7a48dc7ddb63a837191e965a0be1cdfcee1cc44928e5e8ccf0c"
+                                                                                                             },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-thorax.glb":  {
+                                                                                                     "target":  "{$cspdir}dicom3d/atlas/male-classified-thorax.glb",
+                                                                                                     "relativeTarget":  "atlas/male-classified-thorax.glb",
+                                                                                                     "package":  "dicom3d-anatomy-male-systems",
+                                                                                                     "bytes":  5844912,
+                                                                                                     "sha256":  "f13adaa345be6457c76972f6a1360106803ba8e7c5c545972f9220a1d1bf7d2f"
+                                                                                                 },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-thorax.manifest.json":  {
+                                                                                                               "target":  "{$cspdir}dicom3d/atlas/male-classified-thorax.manifest.json",
+                                                                                                               "relativeTarget":  "atlas/male-classified-thorax.manifest.json",
+                                                                                                               "package":  "dicom3d-anatomy-male-systems",
+                                                                                                               "bytes":  549309,
+                                                                                                               "sha256":  "de26103dd75fd344cb8d94624e32b592e4cc91e695c2a208c7b0fc23fc90ecde"
+                                                                                                           },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-upper-limbs.glb":  {
+                                                                                                          "target":  "{$cspdir}dicom3d/atlas/male-classified-upper-limbs.glb",
+                                                                                                          "relativeTarget":  "atlas/male-classified-upper-limbs.glb",
+                                                                                                          "package":  "dicom3d-anatomy-male-systems",
+                                                                                                          "bytes":  665888,
+                                                                                                          "sha256":  "5699b07d9501029922e6329825fc113eb1e5524321b5e3b16813d6db57c30549"
+                                                                                                      },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-upper-limbs.manifest.json":  {
+                                                                                                                    "target":  "{$cspdir}dicom3d/atlas/male-classified-upper-limbs.manifest.json",
+                                                                                                                    "relativeTarget":  "atlas/male-classified-upper-limbs.manifest.json",
+                                                                                                                    "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                    "bytes":  546821,
+                                                                                                                    "sha256":  "eeb0f0a537433722beb84c7ed3d35b892ebf683941f023a2fff7bd37fd74005f"
+                                                                                                                },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-vessels.glb":  {
+                                                                                                      "target":  "{$cspdir}dicom3d/atlas/male-classified-vessels.glb",
+                                                                                                      "relativeTarget":  "atlas/male-classified-vessels.glb",
+                                                                                                      "package":  "dicom3d-anatomy-male-systems",
+                                                                                                      "bytes":  253488,
+                                                                                                      "sha256":  "f8223fa5a508dc542adfc6e34844d66a1d7e8c39b23044bc79f7288242d76a2f"
+                                                                                                  },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-classified-vessels.manifest.json":  {
+                                                                                                                "target":  "{$cspdir}dicom3d/atlas/male-classified-vessels.manifest.json",
+                                                                                                                "relativeTarget":  "atlas/male-classified-vessels.manifest.json",
+                                                                                                                "package":  "dicom3d-anatomy-male-systems",
+                                                                                                                "bytes":  545537,
+                                                                                                                "sha256":  "e41cb147cbcfa4f25a19ff3d46366921405ff8593cdf5de6f01aa060b172c2d7"
+                                                                                                            },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-source-table-repairs.glb":  {
+                                                                                                        "target":  "{$cspdir}dicom3d/atlas/male-source-table-repairs.glb",
+                                                                                                        "relativeTarget":  "atlas/male-source-table-repairs.glb",
+                                                                                                        "package":  "dicom3d-anatomy-male-metadata",
+                                                                                                        "bytes":  34340,
+                                                                                                        "sha256":  "6f472a2e087a8cf41e930a292496b456e70de678d3d49829693ff97ea7348001"
+                                                                                                    },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-source-table-repairs.manifest.json":  {
+                                                                                                                  "target":  "{$cspdir}dicom3d/atlas/male-source-table-repairs.manifest.json",
+                                                                                                                  "relativeTarget":  "atlas/male-source-table-repairs.manifest.json",
+                                                                                                                  "package":  "dicom3d-anatomy-male-metadata",
+                                                                                                                  "bytes":  4457,
+                                                                                                                  "sha256":  "673638f340e7a47129044ef245b0b195b8534c07fb1508a1c22785941d23c8ff"
+                                                                                                              },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-source43-recoveries.glb":  {
+                                                                                                       "target":  "{$cspdir}dicom3d/atlas/male-source43-recoveries.glb",
+                                                                                                       "relativeTarget":  "atlas/male-source43-recoveries.glb",
+                                                                                                       "package":  "dicom3d-anatomy-male-metadata",
+                                                                                                       "bytes":  847180,
+                                                                                                       "sha256":  "ac6dd26a50dc5a0ca8749652a4e887dc0435ef87c40a6c686cfd2ac04fdb0ad4"
+                                                                                                   },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-source43-recoveries.manifest.json":  {
+                                                                                                                 "target":  "{$cspdir}dicom3d/atlas/male-source43-recoveries.manifest.json",
+                                                                                                                 "relativeTarget":  "atlas/male-source43-recoveries.manifest.json",
+                                                                                                                 "package":  "dicom3d-anatomy-male-metadata",
+                                                                                                                 "bytes":  33105,
+                                                                                                                 "sha256":  "f79d218795ae4318771660af0246a595a36ec627045ee3a6aef5495766916dd1"
+                                                                                                             },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-lower-middle.glb":  {
+                                                                                                                    "target":  "{$cspdir}dicom3d/atlas/male-unclassified-height-lower-middle.glb",
+                                                                                                                    "relativeTarget":  "atlas/male-unclassified-height-lower-middle.glb",
+                                                                                                                    "package":  "dicom3d-anatomy-male-unclassified-lower",
+                                                                                                                    "bytes":  6320112,
+                                                                                                                    "sha256":  "06e70d5ea80a0cc8053503ad6d5c2ac500f5a198c308dda2c358a2be1bbaa170"
+                                                                                                                },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-lower-middle.manifest.json":  {
+                                                                                                                              "target":  "{$cspdir}dicom3d/atlas/male-unclassified-height-lower-middle.manifest.json",
+                                                                                                                              "relativeTarget":  "atlas/male-unclassified-height-lower-middle.manifest.json",
+                                                                                                                              "package":  "dicom3d-anatomy-male-unclassified-lower",
+                                                                                                                              "bytes":  574263,
+                                                                                                                              "sha256":  "26d5d0da1dc738a34750d980509690f40bbc36526bc1985ed919365863aac92d"
+                                                                                                                          },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-lower.glb":  {
+                                                                                                             "target":  "{$cspdir}dicom3d/atlas/male-unclassified-height-lower.glb",
+                                                                                                             "relativeTarget":  "atlas/male-unclassified-height-lower.glb",
+                                                                                                             "package":  "dicom3d-anatomy-male-unclassified-lower",
+                                                                                                             "bytes":  9281904,
+                                                                                                             "sha256":  "ce23cd99b8b06a11aa7ebd2ca303aa826bd664072f5ec61866f2914c421565d7"
+                                                                                                         },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-lower.manifest.json":  {
+                                                                                                                       "target":  "{$cspdir}dicom3d/atlas/male-unclassified-height-lower.manifest.json",
+                                                                                                                       "relativeTarget":  "atlas/male-unclassified-height-lower.manifest.json",
+                                                                                                                       "package":  "dicom3d-anatomy-male-unclassified-lower",
+                                                                                                                       "bytes":  577388,
+                                                                                                                       "sha256":  "a46a05ea9128bcb1edb3bf2b31ef825961644339a8f7e52a8c1f03ec89489c5a"
+                                                                                                                   },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-upper-middle.glb":  {
+                                                                                                                    "target":  "{$cspdir}dicom3d/atlas/male-unclassified-height-upper-middle.glb",
+                                                                                                                    "relativeTarget":  "atlas/male-unclassified-height-upper-middle.glb",
+                                                                                                                    "package":  "dicom3d-anatomy-male-unclassified-upper",
+                                                                                                                    "bytes":  21899124,
+                                                                                                                    "sha256":  "f4259ae51d0b5727fff170e5ff2759ffa0d03b5bae98d97d0a1f04e9645f7d96"
+                                                                                                                },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-upper-middle.manifest.json":  {
+                                                                                                                              "target":  "{$cspdir}dicom3d/atlas/male-unclassified-height-upper-middle.manifest.json",
+                                                                                                                              "relativeTarget":  "atlas/male-unclassified-height-upper-middle.manifest.json",
+                                                                                                                              "package":  "dicom3d-anatomy-male-unclassified-upper",
+                                                                                                                              "bytes":  621811,
+                                                                                                                              "sha256":  "dd6c079eb2e537ac4c988edf04efa625c4d8884cacb5d87c218e4f98aafa1c13"
+                                                                                                                          },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-upper.glb":  {
+                                                                                                             "target":  "{$cspdir}dicom3d/atlas/male-unclassified-height-upper.glb",
+                                                                                                             "relativeTarget":  "atlas/male-unclassified-height-upper.glb",
+                                                                                                             "package":  "dicom3d-anatomy-male-unclassified-upper",
+                                                                                                             "bytes":  31591336,
+                                                                                                             "sha256":  "4268085fe1d0fe49d874d83224827dd3c1bebaebf56c9eb9052dae6b23b07a24"
+                                                                                                         },
+                  "prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-upper.manifest.json":  {
+                                                                                                                       "target":  "{$cspdir}dicom3d/atlas/male-unclassified-height-upper.manifest.json",
+                                                                                                                       "relativeTarget":  "atlas/male-unclassified-height-upper.manifest.json",
+                                                                                                                       "package":  "dicom3d-anatomy-male-unclassified-upper",
+                                                                                                                       "bytes":  710898,
+                                                                                                                       "sha256":  "db6e0e1557cf419c6a0a7fedf64460af781a6aab0a305eec7ae7cdf156e1757a"
+                                                                                                                   },
+                  "prototypes/alpha/three-prototype/expanded-atlas/source-native.json":  {
+                                                                                             "target":  "{$cspdir}dicom3d/atlas/source-native.json",
+                                                                                             "relativeTarget":  "atlas/source-native.json",
+                                                                                             "package":  "dicom3d-anatomy-male-metadata",
+                                                                                             "bytes":  7260913,
+                                                                                             "sha256":  "c2c37ac15ea112c7b6cbd4aa2f641492af0f4bca945465e57c6d25c5578c356c"
+                                                                                         },
+                  "public/attribution/BODYParts3D-NOTICE.txt":  {
+                                                                    "target":  "{$cspdir}dicom3d/attribution/BODYParts3D-NOTICE.txt",
+                                                                    "relativeTarget":  "attribution/BODYParts3D-NOTICE.txt",
+                                                                    "package":  "dicom3d-viewer-runtime",
+                                                                    "bytes":  1009,
+                                                                    "sha256":  "bab5d23320d2aaacbd72f9f5d62b082fb6319b3de434f75ad587c7e5dfdff024"
+                                                                },
+                  "public/demo-build-manifest.json":  {
+                                                          "target":  "{$cspdir}dicom3d/demo-build-manifest.json",
+                                                          "relativeTarget":  "demo-build-manifest.json",
+                                                          "package":  "dicom3d-viewer-runtime",
+                                                          "bytes":  56942,
+                                                          "sha256":  "866f0dd58acfbb34d753ed815920da1d89b5f27e71f7672b482afc3667969e44"
+                                                      },
+                  "reference/public/demo/h000/NOTICE.md":  {
+                                                               "target":  "{$cspdir}dicom3d/demo/h000/NOTICE.md",
+                                                               "relativeTarget":  "demo/h000/NOTICE.md",
+                                                               "package":  "dicom3d-imaging-reference",
+                                                               "bytes":  3865,
+                                                               "sha256":  "0dfff975e61696fd4b570e32b38e84ef4515ebb812906196169aab0818081d2a"
+                                                           },
+                  "reference/public/demo/h000/ct.npy.bin":  {
+                                                                "target":  "{$cspdir}dicom3d/demo/h000/ct.npy.bin",
+                                                                "relativeTarget":  "demo/h000/ct.npy.bin",
+                                                                "package":  "dicom3d-imaging-reference",
+                                                                "bytes":  32972849,
+                                                                "sha256":  "645c9ebaf383bb447e415e0a400973aabb2da50e147033fb710180fa0b179b88"
+                                                            },
+                  "reference/public/demo/h000/lesion.glb":  {
+                                                                "target":  "{$cspdir}dicom3d/demo/h000/lesion.glb",
+                                                                "relativeTarget":  "demo/h000/lesion.glb",
+                                                                "package":  "dicom3d-imaging-reference",
+                                                                "bytes":  263976,
+                                                                "sha256":  "0e77bfb887791614b5fcb15c614c4948ae4d48e24ab6e9fa289aa0603c66076d"
+                                                            },
+                  "reference/public/demo/h000/mask.npy.bin":  {
+                                                                  "target":  "{$cspdir}dicom3d/demo/h000/mask.npy.bin",
+                                                                  "relativeTarget":  "demo/h000/mask.npy.bin",
+                                                                  "package":  "dicom3d-imaging-reference",
+                                                                  "bytes":  28346,
+                                                                  "sha256":  "44c55da565e520ee2d1eee25710650d23ada10bfb510c2e39e1cabb06ec0399c"
+                                                              },
+                  "reference/public/demo/h000/source-binding.json":  {
+                                                                         "target":  "{$cspdir}dicom3d/demo/h000/source-binding.json",
+                                                                         "relativeTarget":  "demo/h000/source-binding.json",
+                                                                         "package":  "dicom3d-imaging-reference",
+                                                                         "bytes":  22129,
+                                                                         "sha256":  "605073678ef244b7ebd44995d01789e79f5cb31a715c66a21d4b76b12161d73e"
+                                                                     },
+                  "distribution-manifest.json":  {
+                                                     "target":  "{$cspdir}dicom3d/distribution-manifest.json",
+                                                     "relativeTarget":  "distribution-manifest.json",
+                                                     "package":  "dicom3d-viewer-runtime",
+                                                     "bytes":  2174,
+                                                     "sha256":  "cfbdab4d8c07bdffce88a7987e9d4750f6030fb62c9b3be50bd4a9ad03c8a796"
+                                                 },
+                  "prototypes/alpha/three-prototype/atlas-delta/HRA-FEMALE-NOTICE.txt":  {
+                                                                                             "target":  "{$cspdir}dicom3d/female-delta/HRA-FEMALE-NOTICE.txt",
+                                                                                             "relativeTarget":  "female-delta/HRA-FEMALE-NOTICE.txt",
+                                                                                             "package":  "dicom3d-anatomy-female",
+                                                                                             "bytes":  1530,
+                                                                                             "sha256":  "cf715c70da92f480733fc6930caf3222bef53767c7840f1e643607612b1a5070"
+                                                                                         },
+                  "prototypes/alpha/three-prototype/atlas-delta/female-delta.json":  {
+                                                                                         "target":  "{$cspdir}dicom3d/female-delta/female-delta.json",
+                                                                                         "relativeTarget":  "female-delta/female-delta.json",
+                                                                                         "package":  "dicom3d-anatomy-female",
+                                                                                         "bytes":  1524,
+                                                                                         "sha256":  "a7ad06851a0f87a1f91673c9b91bf2a8e674a96744028b06d655085b8415cee4"
+                                                                                     },
+                  "prototypes/alpha/three-prototype/atlas-delta/female-reproductive-delta.glb":  {
+                                                                                                     "target":  "{$cspdir}dicom3d/female-delta/female-reproductive-delta.glb",
+                                                                                                     "relativeTarget":  "female-delta/female-reproductive-delta.glb",
+                                                                                                     "package":  "dicom3d-anatomy-female",
+                                                                                                     "bytes":  2596748,
+                                                                                                     "sha256":  "8902e11a7487e021ef88c73201178b00d2dfac384a4d91f9737d3ca4f8eea812"
+                                                                                                 },
+                  "prototypes/alpha/three-prototype/atlas-delta/female-reproductive-delta.manifest.json":  {
+                                                                                                               "target":  "{$cspdir}dicom3d/female-delta/female-reproductive-delta.manifest.json",
+                                                                                                               "relativeTarget":  "female-delta/female-reproductive-delta.manifest.json",
+                                                                                                               "package":  "dicom3d-anatomy-female",
+                                                                                                               "bytes":  2255,
+                                                                                                               "sha256":  "9a5b53500ac94ea36349d1dd6f9c9408d06709bd4ecab1f74df0840126dfd1b7"
+                                                                                                           },
+                  "prototypes/alpha/three-prototype/atlas-delta/female-source-complete-delta.glb":  {
+                                                                                                        "target":  "{$cspdir}dicom3d/female-delta/female-source-complete-delta.glb",
+                                                                                                        "relativeTarget":  "female-delta/female-source-complete-delta.glb",
+                                                                                                        "package":  "dicom3d-anatomy-female",
+                                                                                                        "bytes":  42118492,
+                                                                                                        "sha256":  "cfb90ccced3bfca14073ac4f083d90b5336ca0202a9bf143b2ed2c23458fa9bd"
+                                                                                                    },
+                  "prototypes/alpha/three-prototype/atlas-delta/female-source-complete-delta.manifest.json":  {
+                                                                                                                  "target":  "{$cspdir}dicom3d/female-delta/female-source-complete-delta.manifest.json",
+                                                                                                                  "relativeTarget":  "female-delta/female-source-complete-delta.manifest.json",
+                                                                                                                  "package":  "dicom3d-anatomy-female",
+                                                                                                                  "bytes":  25380,
+                                                                                                                  "sha256":  "f60c62156efee33873063c118ec31f59e1d61db7563d44d32c53103e2f43a54f"
+                                                                                                              },
+                  "prototypes/alpha/three-prototype/atlas-delta/female-source-native.json":  {
+                                                                                                 "target":  "{$cspdir}dicom3d/female-delta/female-source-native.json",
+                                                                                                 "relativeTarget":  "female-delta/female-source-native.json",
+                                                                                                 "package":  "dicom3d-anatomy-female",
+                                                                                                 "bytes":  960589,
+                                                                                                 "sha256":  "b13fdc584e8fbef5cf370a80003a28efaa9bb0ee050e30edf4955dcf38e86895"
+                                                                                             },
+                  "public/index.html":  {
+                                            "target":  "{$cspdir}dicom3d/index.html",
+                                            "relativeTarget":  "index.html",
+                                            "package":  "dicom3d-viewer-runtime",
+                                            "bytes":  1358,
+                                            "sha256":  "9af552d4b09e6729b7580600644208e8b9acdf3db4714d8c102790fec0779d85"
+                                        },
+                  "public/reference.html":  {
+                                                "target":  "{$cspdir}dicom3d/reference.html",
+                                                "relativeTarget":  "reference.html",
+                                                "package":  "dicom3d-viewer-runtime",
+                                                "bytes":  1358,
+                                                "sha256":  "9af552d4b09e6729b7580600644208e8b9acdf3db4714d8c102790fec0779d85"
+                                            },
+                  "public/reference/BODYParts3D-NOTICE.txt":  {
+                                                                  "target":  "{$cspdir}dicom3d/reference/BODYParts3D-NOTICE.txt",
+                                                                  "relativeTarget":  "reference/BODYParts3D-NOTICE.txt",
+                                                                  "package":  "dicom3d-viewer-runtime",
+                                                                  "bytes":  1009,
+                                                                  "sha256":  "bab5d23320d2aaacbd72f9f5d62b082fb6319b3de434f75ad587c7e5dfdff024"
+                                                              },
+                  "third-party/alpha-runtime-NOTICE.txt":  {
+                                                               "target":  "{$cspdir}dicom3d/third-party/alpha-runtime-NOTICE.txt",
+                                                               "relativeTarget":  "third-party/alpha-runtime-NOTICE.txt",
+                                                               "package":  "dicom3d-viewer-runtime",
+                                                               "bytes":  2779,
+                                                               "sha256":  "0b434609064a691d251e03567e74ba0747d66d396bf9076742309bcc95f4aba4"
+                                                           },
+                  "third-party/alpha/babel-runtime-7.29.7-LICENSE.txt":  {
+                                                                             "target":  "{$cspdir}dicom3d/third-party/alpha/babel-runtime-7.29.7-LICENSE.txt",
+                                                                             "relativeTarget":  "third-party/alpha/babel-runtime-7.29.7-LICENSE.txt",
+                                                                             "package":  "dicom3d-viewer-runtime",
+                                                                             "bytes":  1106,
+                                                                             "sha256":  "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+                                                                         },
+                  "third-party/alpha/base64-js-1.5.1-LICENSE.txt":  {
+                                                                        "target":  "{$cspdir}dicom3d/third-party/alpha/base64-js-1.5.1-LICENSE.txt",
+                                                                        "relativeTarget":  "third-party/alpha/base64-js-1.5.1-LICENSE.txt",
+                                                                        "package":  "dicom3d-viewer-runtime",
+                                                                        "bytes":  1081,
+                                                                        "sha256":  "5b37224c080cdcc97c871ada971c224e9926370fe74f11b539aa1cf9f3b1aca1"
+                                                                    },
+                  "third-party/alpha/buffer-6.0.3-LICENSE.txt":  {
+                                                                     "target":  "{$cspdir}dicom3d/third-party/alpha/buffer-6.0.3-LICENSE.txt",
+                                                                     "relativeTarget":  "third-party/alpha/buffer-6.0.3-LICENSE.txt",
+                                                                     "package":  "dicom3d-viewer-runtime",
+                                                                     "bytes":  1106,
+                                                                     "sha256":  "06bafa45fdad2579ba0e43b0c9b2c6290287c99c4203c300254a462b38a307f6"
+                                                                 },
+                  "third-party/alpha/ieee754-1.2.1-LICENSE.txt":  {
+                                                                      "target":  "{$cspdir}dicom3d/third-party/alpha/ieee754-1.2.1-LICENSE.txt",
+                                                                      "relativeTarget":  "third-party/alpha/ieee754-1.2.1-LICENSE.txt",
+                                                                      "package":  "dicom3d-viewer-runtime",
+                                                                      "bytes":  1465,
+                                                                      "sha256":  "18d45466ba3253deae04667e267a91ea8de8548f18c1125264d1c9db28194cc1"
+                                                                  },
+                  "third-party/alpha/its-fine-2.0.0-LICENSE.txt":  {
+                                                                       "target":  "{$cspdir}dicom3d/third-party/alpha/its-fine-2.0.0-LICENSE.txt",
+                                                                       "relativeTarget":  "third-party/alpha/its-fine-2.0.0-LICENSE.txt",
+                                                                       "package":  "dicom3d-viewer-runtime",
+                                                                       "bytes":  1072,
+                                                                       "sha256":  "643123eeb38f154d93cb8323e1289a648d3f343b411a9340453c010e325d0c82"
+                                                                   },
+                  "third-party/alpha/react-LICENSE.txt":  {
+                                                              "target":  "{$cspdir}dicom3d/third-party/alpha/react-LICENSE.txt",
+                                                              "relativeTarget":  "third-party/alpha/react-LICENSE.txt",
+                                                              "package":  "dicom3d-viewer-runtime",
+                                                              "bytes":  1088,
+                                                              "sha256":  "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+                                                          },
+                  "third-party/alpha/react-dom-LICENSE.txt":  {
+                                                                  "target":  "{$cspdir}dicom3d/third-party/alpha/react-dom-LICENSE.txt",
+                                                                  "relativeTarget":  "third-party/alpha/react-dom-LICENSE.txt",
+                                                                  "package":  "dicom3d-viewer-runtime",
+                                                                  "bytes":  1088,
+                                                                  "sha256":  "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+                                                              },
+                  "third-party/alpha/react-three-fiber-LICENSE.txt":  {
+                                                                          "target":  "{$cspdir}dicom3d/third-party/alpha/react-three-fiber-LICENSE.txt",
+                                                                          "relativeTarget":  "third-party/alpha/react-three-fiber-LICENSE.txt",
+                                                                          "package":  "dicom3d-viewer-runtime",
+                                                                          "bytes":  1072,
+                                                                          "sha256":  "9c35b5de7b7493a707fffe4eb23bd2f7f449153c1911f7c6eefb4e591fd5349a"
+                                                                      },
+                  "third-party/alpha/react-use-measure-2.1.7-LICENSE.txt":  {
+                                                                                "target":  "{$cspdir}dicom3d/third-party/alpha/react-use-measure-2.1.7-LICENSE.txt",
+                                                                                "relativeTarget":  "third-party/alpha/react-use-measure-2.1.7-LICENSE.txt",
+                                                                                "package":  "dicom3d-viewer-runtime",
+                                                                                "bytes":  1072,
+                                                                                "sha256":  "9c35b5de7b7493a707fffe4eb23bd2f7f449153c1911f7c6eefb4e591fd5349a"
+                                                                            },
+                  "third-party/alpha/rolldown-1.2.13-LICENSE.txt":  {
+                                                                        "target":  "{$cspdir}dicom3d/third-party/alpha/rolldown-1.2.13-LICENSE.txt",
+                                                                        "relativeTarget":  "third-party/alpha/rolldown-1.2.13-LICENSE.txt",
+                                                                        "package":  "dicom3d-viewer-runtime",
+                                                                        "bytes":  1302,
+                                                                        "sha256":  "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+                                                                    },
+                  "third-party/alpha/rolldown-1.2.13-THIRD-PARTY-LICENSE.txt":  {
+                                                                                    "target":  "{$cspdir}dicom3d/third-party/alpha/rolldown-1.2.13-THIRD-PARTY-LICENSE.txt",
+                                                                                    "relativeTarget":  "third-party/alpha/rolldown-1.2.13-THIRD-PARTY-LICENSE.txt",
+                                                                                    "package":  "dicom3d-viewer-runtime",
+                                                                                    "bytes":  2209,
+                                                                                    "sha256":  "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c"
+                                                                                },
+                  "third-party/alpha/rolldown-1.2.18-LICENSE.txt":  {
+                                                                        "target":  "{$cspdir}dicom3d/third-party/alpha/rolldown-1.2.18-LICENSE.txt",
+                                                                        "relativeTarget":  "third-party/alpha/rolldown-1.2.18-LICENSE.txt",
+                                                                        "package":  "dicom3d-viewer-runtime",
+                                                                        "bytes":  1302,
+                                                                        "sha256":  "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+                                                                    },
+                  "third-party/alpha/rolldown-1.2.18-THIRD-PARTY-LICENSE.txt":  {
+                                                                                    "target":  "{$cspdir}dicom3d/third-party/alpha/rolldown-1.2.18-THIRD-PARTY-LICENSE.txt",
+                                                                                    "relativeTarget":  "third-party/alpha/rolldown-1.2.18-THIRD-PARTY-LICENSE.txt",
+                                                                                    "package":  "dicom3d-viewer-runtime",
+                                                                                    "bytes":  2209,
+                                                                                    "sha256":  "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c"
+                                                                                },
+                  "third-party/alpha/scheduler-0.27.0-LICENSE.txt":  {
+                                                                         "target":  "{$cspdir}dicom3d/third-party/alpha/scheduler-0.27.0-LICENSE.txt",
+                                                                         "relativeTarget":  "third-party/alpha/scheduler-0.27.0-LICENSE.txt",
+                                                                         "package":  "dicom3d-viewer-runtime",
+                                                                         "bytes":  1088,
+                                                                         "sha256":  "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+                                                                     },
+                  "third-party/alpha/suspend-react-0.1.3-LICENSE.txt":  {
+                                                                            "target":  "{$cspdir}dicom3d/third-party/alpha/suspend-react-0.1.3-LICENSE.txt",
+                                                                            "relativeTarget":  "third-party/alpha/suspend-react-0.1.3-LICENSE.txt",
+                                                                            "package":  "dicom3d-viewer-runtime",
+                                                                            "bytes":  1070,
+                                                                            "sha256":  "997e79b828d8b85d6f18730c8dbf58074811360a199506bd84e1263e17c227a2"
+                                                                        },
+                  "third-party/alpha/three-LICENSE.txt":  {
+                                                              "target":  "{$cspdir}dicom3d/third-party/alpha/three-LICENSE.txt",
+                                                              "relativeTarget":  "third-party/alpha/three-LICENSE.txt",
+                                                              "package":  "dicom3d-viewer-runtime",
+                                                              "bytes":  1081,
+                                                              "sha256":  "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+                                                          },
+                  "third-party/alpha/use-sync-external-store-1.6.0-LICENSE.txt":  {
+                                                                                      "target":  "{$cspdir}dicom3d/third-party/alpha/use-sync-external-store-1.6.0-LICENSE.txt",
+                                                                                      "relativeTarget":  "third-party/alpha/use-sync-external-store-1.6.0-LICENSE.txt",
+                                                                                      "package":  "dicom3d-viewer-runtime",
+                                                                                      "bytes":  1088,
+                                                                                      "sha256":  "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+                                                                                  },
+                  "third-party/alpha/vite-8.2.4-LICENSE.txt":  {
+                                                                   "target":  "{$cspdir}dicom3d/third-party/alpha/vite-8.2.4-LICENSE.txt",
+                                                                   "relativeTarget":  "third-party/alpha/vite-8.2.4-LICENSE.txt",
+                                                                   "package":  "dicom3d-viewer-runtime",
+                                                                   "bytes":  112425,
+                                                                   "sha256":  "387dd7baa307083401a27c58c362c30832f5ba1dba84f10cc22c33401523f45c"
+                                                               },
+                  "third-party/alpha/vite-8.3.7-LICENSE.txt":  {
+                                                                   "target":  "{$cspdir}dicom3d/third-party/alpha/vite-8.3.7-LICENSE.txt",
+                                                                   "relativeTarget":  "third-party/alpha/vite-8.3.7-LICENSE.txt",
+                                                                   "package":  "dicom3d-viewer-runtime",
+                                                                   "bytes":  98196,
+                                                                   "sha256":  "a22152baa1aef74402443008e767e7c689a524c0909d19b0431d97f5ab066a13"
+                                                               },
+                  "third-party/alpha/zustand-5.0.14-LICENSE.txt":  {
+                                                                       "target":  "{$cspdir}dicom3d/third-party/alpha/zustand-5.0.14-LICENSE.txt",
+                                                                       "relativeTarget":  "third-party/alpha/zustand-5.0.14-LICENSE.txt",
+                                                                       "package":  "dicom3d-viewer-runtime",
+                                                                       "bytes":  1070,
+                                                                       "sha256":  "c1e6e266563517467b1bf874817d23e426f3149252bd7d42758cd697514b8417"
+                                                                   },
+                  "third-party/babylon-lite-1.32.0-LICENSE.txt":  {
+                                                                      "target":  "{$cspdir}dicom3d/third-party/babylon-lite-1.32.0-LICENSE.txt",
+                                                                      "relativeTarget":  "third-party/babylon-lite-1.32.0-LICENSE.txt",
+                                                                      "package":  "dicom3d-viewer-runtime",
+                                                                      "bytes":  11558,
+                                                                      "sha256":  "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+                                                                  },
+                  "third-party/babylon-lite-1.32.0-NOTICE.txt":  {
+                                                                     "target":  "{$cspdir}dicom3d/third-party/babylon-lite-1.32.0-NOTICE.txt",
+                                                                     "relativeTarget":  "third-party/babylon-lite-1.32.0-NOTICE.txt",
+                                                                     "package":  "dicom3d-viewer-runtime",
+                                                                     "bytes":  24172,
+                                                                     "sha256":  "d9e24e1a24640764b396988e72c03bfc55b3a846dba597c2b12c54f24c1d8d2a"
+                                                                 },
+                  "third-party/rolldown-1.2.12-LICENSE.txt":  {
+                                                                  "target":  "{$cspdir}dicom3d/third-party/rolldown-1.2.12-LICENSE.txt",
+                                                                  "relativeTarget":  "third-party/rolldown-1.2.12-LICENSE.txt",
+                                                                  "package":  "dicom3d-viewer-runtime",
+                                                                  "bytes":  1327,
+                                                                  "sha256":  "ee8d372d68008666f5440b5796ba69a136fd0e20367a12a6da46d5d7f2c801b2"
+                                                              },
+                  "third-party/rolldown-1.2.12-THIRD-PARTY-LICENSE.txt":  {
+                                                                              "target":  "{$cspdir}dicom3d/third-party/rolldown-1.2.12-THIRD-PARTY-LICENSE.txt",
+                                                                              "relativeTarget":  "third-party/rolldown-1.2.12-THIRD-PARTY-LICENSE.txt",
+                                                                              "package":  "dicom3d-viewer-runtime",
+                                                                              "bytes":  2241,
+                                                                              "sha256":  "fcbd1211cdcf5f0672c625bf4ba9ef099d843173cee052c72b47846432241a92"
+                                                                          },
+                  "third-party/vite-8.3.0-CORE-LICENSE.txt":  {
+                                                                  "target":  "{$cspdir}dicom3d/third-party/vite-8.3.0-CORE-LICENSE.txt",
+                                                                  "relativeTarget":  "third-party/vite-8.3.0-CORE-LICENSE.txt",
+                                                                  "package":  "dicom3d-viewer-runtime",
+                                                                  "bytes":  1186,
+                                                                  "sha256":  "309321f40d1897c40532885dd686e7ba884c499f8fde3954740e10e4e1d16fab"
+                                                              }
+              },
+    "summary":  {
+                    "dicom3d-anatomy-male-unclassified-upper":  {
+                                                                    "files":  4,
+                                                                    "bytes":  54823169
+                                                                },
+                    "dicom3d-imaging-reference":  {
+                                                      "files":  11,
+                                                      "bytes":  42506758
+                                                  },
+                    "dicom3d-anatomy-male-other":  {
+                                                       "files":  2,
+                                                       "bytes":  22849120
+                                                   },
+                    "dicom3d-anatomy-male-unclassified-lower":  {
+                                                                    "files":  4,
+                                                                    "bytes":  16753667
+                                                                },
+                    "dicom3d-anatomy-male-metadata":  {
+                                                          "files":  7,
+                                                          "bytes":  9227252
+                                                      },
+                    "dicom3d-anatomy-male-systems":  {
+                                                         "files":  20,
+                                                         "bytes":  65560006
+                                                     },
+                    "dicom3d-anatomy-female":  {
+                                                   "files":  10,
+                                                   "bytes":  59500933
+                                               },
+                    "dicom3d-viewer-runtime":  {
+                                                   "files":  66,
+                                                   "bytes":  3270240
+                                               }
+                }
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.5 — Modular Platform Packaging (development candidate)
+
+Unreleased candidate. Replace the 0.8.0 single-package/external-provisioner packaging experiments with native IPM dependency ownership: a headless `dicom3d-core`, replaceable `dicom3d-frontend`, semantic anatomy/imaging payload modules and a tiny top-level `dicom3d` composer. Backend FHIR source/study binding moves from the frontend entry class into Core. A fresh local stock-IPM qualification resolved all 12 modules from one top-level load, matched all 124 package-owned frontend files exactly, enforced Core dependency protection and passed dependency-safe teardown. Largest measured package: `dicom3d-imaging-reference` at 42,275,494 TGZ bytes / 56,367,328 Base64 bytes. Public/test-registry publication and fresh visible rendering remain separate gates. See [architecture](docs/IPM_085_ARCHITECTURE.md), [install candidate](docs/INSTALL_085.md) and [qualification receipt](docs/receipts/2026-12-12-ipm-085-modular-qualification.md).
+
 ## 0.7.0-alpha.1 — Anatomy & Imaging Foundation
 
 The Three.js/R3F alpha's expanded source-native anatomy, H000 CT/SEG presentation, contextual learning and materialization have separately recorded local static/Core/IPM qualification. See [release notes](docs/RELEASE_NOTES_070_ALPHA1.md), [exact downloads](docs/DOWNLOADS_070_ALPHA.md) and [acceptance boundaries](docs/RELEASE_070_ALPHA_ACCEPTANCE.md). Publication and Pages dispatch require separate operator approval; v0.6.5 remains the preserved stable rollback. No native installer, live PACS/organ-segmentation provider, registry update or installed migration/rollback is implied.

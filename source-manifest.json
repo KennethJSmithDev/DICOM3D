@@ -1,6 +1,6 @@
 {
-  "distribution": "DICOM3D v0.8.0 source inventory",
-  "version": "0.8.0",
+  "distribution": "DICOM3D v0.8.5 modular source inventory",
+  "version": "0.8.5",
   "commitBinding": "The external release/artifact manifest identifies the later exact packaging commit. This inventory excludes itself and distribution-manifest.json to avoid circular hashes.",
   "files": {
     ".dockerignore": {
@@ -12,8 +12,8 @@
       "sha256": "da5ff4b8c1ca2e768ef4152c5e55bc85f2e56627367a89ec8a5baffea599ed68"
     },
     ".gitattributes": {
-      "bytes": 2330,
-      "sha256": "2d4eafcf738a5811e4b0eae4f2c6f97a8a64c08d053359d202375892fc387686"
+      "bytes": 2549,
+      "sha256": "b0fce32b85f1d3f04380b85a51d1927d8864f77c15681e8a2f1f2eedb56a8a74"
     },
     ".github/FUNDING.yml": {
       "bytes": 25,
@@ -36,8 +36,8 @@
       "sha256": "0deb1a089a14138d172c7cc7c7985133c8e27ff776d0af62536161dddefad0f7"
     },
     "CHANGELOG.md": {
-      "bytes": 10011,
-      "sha256": "521d045a330f78886bc75a5f4d8aa0bff7d79034d5da45f397849dac6638b02b"
+      "bytes": 11017,
+      "sha256": "cf3db07e658adeed9bf545873338d7ffbdce194f9ae3e73cf6e2119d7928ea65"
     },
     "CODE_OF_CONDUCT.md": {
       "bytes": 5229,
@@ -71,17 +71,21 @@
       "bytes": 741,
       "sha256": "82434fe04e921523bff967f06dc63b26d847d0b1e2c99797ee5b475e12a81623"
     },
+    "PROJECT-GUIDE.md": {
+      "bytes": 12373,
+      "sha256": "173f49012e3001280ee9c836e90198362f0f0c241697d21232feaa398b12610c"
+    },
     "README.md": {
-      "bytes": 12400,
-      "sha256": "48353f87312be1b8ce0c47f69ed89542bd17aed881ff7a1d134ee11d60ded3e2"
+      "bytes": 12021,
+      "sha256": "e26756bb3711625aecfc9dfd838e5a0025dc799ef52020ecfad9bdcd8b71a37a"
     },
     "ROADMAP.md": {
-      "bytes": 8520,
-      "sha256": "30ff081f7abe9f1d77f1e3814634e1cb58a4b7f73fa74a07f0bc89049753717d"
+      "bytes": 9651,
+      "sha256": "15f6ec1e95cb0125f946e5d0441414f6ec9a6a971e4ddc111d9f90151a6d971b"
     },
     "VERSIONING.md": {
-      "bytes": 4159,
-      "sha256": "b3a589848bc6ad70a2bed88f3703e17f2e08d9c0020028736c7ecc6de2329e47"
+      "bytes": 4285,
+      "sha256": "1fb2b7579f36392c1c2e3ebc6d95667b67d4868f34fb597658ac18e4d0997f6e"
     },
     "assets/branding/dicom3d-logo.png": {
       "bytes": 1760827,
@@ -235,17 +239,29 @@
       "bytes": 8830,
       "sha256": "2982b7cf359cb34e5c6112fa3706f4b91e2513389f62e3d6c97d32e08f48651a"
     },
+    "docs/INSTALL_080.md": {
+      "bytes": 1490,
+      "sha256": "b56d9a484b1bad0ac67696232434590d37a12a56683957944f0254e25372e5ad"
+    },
+    "docs/INSTALL_085.md": {
+      "bytes": 1463,
+      "sha256": "c71e71c9925b2bca0a06d9992429f3c87544f36bdf90ec552a6dc19f0f518913"
+    },
     "docs/INSTALL_CORE.md": {
       "bytes": 2427,
       "sha256": "24ee4a53eed6e3fd73a02fb6983130332bf09fa75c28cb7e718e56e337557c59"
     },
     "docs/INSTALL_SPLIT_IPM.md": {
-      "bytes": 1633,
-      "sha256": "ea8f4fc4295cfe72c3ed0f01f655c6e2349016a86020b3862bcc5eff38213aef"
+      "bytes": 2035,
+      "sha256": "19cc511906e5006366f7effc129c84909a4199ac4685b4ab8b8bb266c8a30615"
     },
     "docs/INTEROPERABILITY_065.md": {
       "bytes": 2115,
       "sha256": "33fa2f2052d09a06bb93b168a4bd75c358b8a108b978675de09ed21a58c31267"
+    },
+    "docs/IPM_085_ARCHITECTURE.md": {
+      "bytes": 2781,
+      "sha256": "7093ac3c2394d12efeaeb8ff081cfcc8f73cc33c343d5e214ad2bd5dc2ed334e"
     },
     "docs/IRIS_DOCKER_DEV_051.md": {
       "bytes": 7814,
@@ -331,6 +347,10 @@
       "bytes": 3369,
       "sha256": "e24a5728641d3b6e4e1b814516a3476f3849f385fdaf17a334b2c30c6eae76a4"
     },
+    "docs/RELEASE_NOTES_085.md": {
+      "bytes": 1678,
+      "sha256": "8f6cee41e5bd4c39496de0ee09942443174d636eb870e2a11d39b77de98f74ba"
+    },
     "docs/ROADMAP_PREVIEW.md": {
       "bytes": 1195,
       "sha256": "fcf0e54e200cbe849ac4113b9c5eda5a546f1af1b8f0624c1fc50750c9dbe95a"
@@ -415,6 +435,10 @@
       "bytes": 4911889,
       "sha256": "ffdcf00e29ae06231c31a08464e2f7db00fb2c282de2cff6f9af06bff5ed0f43"
     },
+    "docs/receipts/2026-12-12-ipm-085-modular-qualification.md": {
+      "bytes": 2823,
+      "sha256": "9792ef4cf4994313bed17bf2b736bfbafd575ccfba20ea6380451aae890cb2d0"
+    },
     "docs/releases/070-alpha1-assets.json": {
       "bytes": 2013,
       "sha256": "1bd1103890cb1bdddf5106d8b1cfa9126ebbe5e42bc799bdbe1e9ffcac0fb485"
@@ -424,8 +448,84 @@
       "sha256": "311fc357b1dc5ed0ffab12a1eff504e605928dc7cfc4837f62f7e98d11d30d98"
     },
     "module.xml": {
-      "bytes": 1411,
-      "sha256": "3ed41b330dc0614f8c620a7e848d87689e94a1f1ad64db7abdaea663290c84fa"
+      "bytes": 628,
+      "sha256": "b08f54040818b4de8ead07163c38da58e350ddaf815a98da2110086448974023"
+    },
+    "packages/README.md": {
+      "bytes": 1817,
+      "sha256": "919fcfc87ce0225b455ab430ec97279079098d1c1963655bb9111de5b146abcc"
+    },
+    "packages/asset-ownership.json": {
+      "bytes": 105988,
+      "sha256": "34a6f339ad19eb144aed2151f113eb708c4583f04fc2d7fbf3f5011c921ef363"
+    },
+    "packages/core/module.xml": {
+      "bytes": 896,
+      "sha256": "3d9b04959a4f998c989886b832e89ae409ca8628678450b7294b1e9939fad89e"
+    },
+    "packages/core/src/DICOM3D/Binding.cls": {
+      "bytes": 1199,
+      "sha256": "97a567f7f066eecba53a25e4a66c3feddd59edfc8692768f7b721381c1fcd0eb"
+    },
+    "packages/core/src/DICOM3D/Health.cls": {
+      "bytes": 555,
+      "sha256": "04d72df90ca2404e851352661805351151d467170f310a99b40fbfefe1c64c83"
+    },
+    "packages/frontend/contracts/frontend-assets.json": {
+      "bytes": 25532,
+      "sha256": "e6bbaad51ee12013a0f64c6ab6344fdf35ea5486e101da01768f0af50ad51245"
+    },
+    "packages/frontend/module.xml": {
+      "bytes": 2133,
+      "sha256": "e3bb583e69ae86cd74aeae6fd65683310726f207cd8ee53275c87ee3eb5b5512"
+    },
+    "packages/frontend/src/DICOM3D/Assets.cls": {
+      "bytes": 2289,
+      "sha256": "858ba82f03a1f7748121f81ee1496b34694aa108464ee5e4d769a533403ec149"
+    },
+    "packages/frontend/src/DICOM3D/Entry.cls": {
+      "bytes": 1717,
+      "sha256": "64813c55aa2e0eca59043f6f1aabd597391d22d4819adb7a343c1ef3cc1dfaa9"
+    },
+    "packages/frontend/src/DICOM3D/InstallMigration.cls": {
+      "bytes": 42203,
+      "sha256": "c42d17a428d17c1bb7f1b58a9085c334020717ec1f7111853c81361490a383a0"
+    },
+    "packages/payloads/anatomy-female/module.xml": {
+      "bytes": 1949,
+      "sha256": "0357f187b8d3d86ade5d5b21a360de1be5777e621b94dacc6aab2f4703c9345e"
+    },
+    "packages/payloads/anatomy-male-metadata/module.xml": {
+      "bytes": 1485,
+      "sha256": "5bad17d3a7de2baba8cc538d9623ba4af1fe88f42ff72447b1165fcb87cde526"
+    },
+    "packages/payloads/anatomy-male-other/module.xml": {
+      "bytes": 712,
+      "sha256": "11edd64ad9f7ee8e45bc08aadb51bf28edc275ab8178a784725ff18ba4e932b5"
+    },
+    "packages/payloads/anatomy-male-systems/module.xml": {
+      "bytes": 3966,
+      "sha256": "e5bf7e47c8f123e813994510e709e4ea564d848150d704132c1709509419dbe9"
+    },
+    "packages/payloads/anatomy-male-unclassified-lower/module.xml": {
+      "bytes": 1187,
+      "sha256": "fccea6c6af963796f2efab9c7b56aa6a1f87f6beea07994d5fc7dbec7deeac56"
+    },
+    "packages/payloads/anatomy-male-unclassified-upper/module.xml": {
+      "bytes": 1187,
+      "sha256": "b42651bf480abb04cb1dced21881a02afb66a053e29f3368ab5a74ef06f73b41"
+    },
+    "packages/payloads/anatomy-male/module.xml": {
+      "bytes": 1119,
+      "sha256": "dec486dd3203a46002f841f0a4f7cb990f17339b31822db770887f2729a0588b"
+    },
+    "packages/payloads/imaging-reference/module.xml": {
+      "bytes": 1730,
+      "sha256": "c1f6ae9c61f7e9a3b26484955e0916799c15570a343f906069fa0c0d0c50a3e9"
+    },
+    "packages/payloads/viewer-runtime/module.xml": {
+      "bytes": 8999,
+      "sha256": "f2dd80fcf972d020e049723d272bf4ed356fbdef53ac9ec60618046babd1c445"
     },
     "prototypes/alpha/.gitattributes": {
       "bytes": 9,
@@ -3207,13 +3307,13 @@
       "bytes": 12831,
       "sha256": "3ea15b1636cd19e7eac2bba2ec4bb7ae5bf35d0236f52041e944abb9b7598c24"
     },
+    "scripts/build-ipm-layout.py": {
+      "bytes": 12638,
+      "sha256": "e75db209166682f31250e96e3e3e6ccd623e878baf9d4ee11fe5f807a3318538"
+    },
     "scripts/build-roadmap.mjs": {
       "bytes": 9938,
       "sha256": "52908c847b2df62704490c1548716d98c01b83ef4141380f8a5f5ae90ab9b459"
-    },
-    "scripts/build-split-ipm.py": {
-      "bytes": 3862,
-      "sha256": "ea9dd6e7c8c6bd1d54bf8011d89cac80c011173c1a4aa58870bed015ab5a26d1"
     },
     "scripts/expand-reference.py": {
       "bytes": 10330,
@@ -3244,8 +3344,32 @@
       "sha256": "fe39765994baa6638a57885864edb1a0bb1c3e396be03ac0abb6f30051dcd5bb"
     },
     "scripts/generate-retirement-051.py": {
-      "bytes": 9696,
-      "sha256": "268f41f4f90ab77bd662879045ab3b78a06cd14ceaa62067ad1a8492aa6f7dae"
+      "bytes": 9617,
+      "sha256": "5e3c3ff52a14a20cb8becc6eb9d0d3a8dd62d6f752ae31ae945bbb536fa0c5e9"
+    },
+    "scripts/legacy/ipm-080/README.md": {
+      "bytes": 730,
+      "sha256": "30465518a2246bcdbeec863b3eb04d4fb09f1f7f413d1e31d7d8476b0e0638cb"
+    },
+    "scripts/legacy/ipm-080/build-split-ipm.py": {
+      "bytes": 3862,
+      "sha256": "ea9dd6e7c8c6bd1d54bf8011d89cac80c011173c1a4aa58870bed015ab5a26d1"
+    },
+    "scripts/legacy/ipm-080/provision-ipm-assets.py": {
+      "bytes": 5575,
+      "sha256": "12aa26fb8c79ee30883da37af51a82275c64116786d14b32070864725d071018"
+    },
+    "scripts/legacy/ipm-080/refresh-package-frontend.py": {
+      "bytes": 11072,
+      "sha256": "d02fc3d37573b5159b84748a44534866e80dc29551dcaa08283efe14ff38dea8"
+    },
+    "scripts/legacy/ipm-080/test-provision-ipm-assets.py": {
+      "bytes": 3053,
+      "sha256": "ab0d2a356263d83177cfcbe24db0c9bef450c06167e46b4588b08d1df1557f9b"
+    },
+    "scripts/legacy/ipm-080/test-refresh-package-frontend.py": {
+      "bytes": 6963,
+      "sha256": "f567d975fe40b1ee0152e38b7a5f7612cc51432fece7a1cf068c7dbbab8c1ea0"
     },
     "scripts/live-h000-ct.mjs": {
       "bytes": 8346,
@@ -3287,10 +3411,6 @@
       "bytes": 1980,
       "sha256": "0284848a4a704017f82ffc7f88c213027aa1d3b9c1e4fad88c90385790276737"
     },
-    "scripts/provision-ipm-assets.py": {
-      "bytes": 5575,
-      "sha256": "12aa26fb8c79ee30883da37af51a82275c64116786d14b32070864725d071018"
-    },
     "scripts/recover-bp3d43i-held.py": {
       "bytes": 12939,
       "sha256": "4a1f2eb0ba18385787014291c2930810e0303eb83df37ea14b9ceaba38847930"
@@ -3298,10 +3418,6 @@
     "scripts/reference_assets.py": {
       "bytes": 2254,
       "sha256": "c6705c003e0b8ba04b8db244de00b8672166aa94b6494820b86f97f7dda11e04"
-    },
-    "scripts/refresh-package-frontend.py": {
-      "bytes": 11072,
-      "sha256": "d02fc3d37573b5159b84748a44534866e80dc29551dcaa08283efe14ff38dea8"
     },
     "scripts/repair-bp3d-export.py": {
       "bytes": 18471,
@@ -3336,8 +3452,8 @@
       "sha256": "ac8e44e3eed863804b5039802de0f920775180746e8b4ff1824767d7e8fa0923"
     },
     "scripts/test-alpha-publication.py": {
-      "bytes": 4024,
-      "sha256": "3636494215951a45982b8ccfe120ddb565cdab341b0ca0da2c939fdd493b660c"
+      "bytes": 4196,
+      "sha256": "ae15c88f137fd2bd61eb7d2120aaf79673a9833fc1f9984758c8d28b00dffe3a"
     },
     "scripts/test-alpha-session.mjs": {
       "bytes": 2037,
@@ -3355,6 +3471,10 @@
       "bytes": 7002,
       "sha256": "4518cde30e3e7ba9a9d321875ee742e299c641a911b3083f3776c055c4126bbf"
     },
+    "scripts/test-ipm-layout.py": {
+      "bytes": 4799,
+      "sha256": "0a8f105baecaf17920531b66d5514bcbf0b4d33bcbe786a65328d806bf91988e"
+    },
     "scripts/test-live-rle.mjs": {
       "bytes": 3602,
       "sha256": "f211d8d119cb9ee3a94209bc94b826f580e718a6f566e570cf2c885cb0534751"
@@ -3370,10 +3490,6 @@
     "scripts/test-preview-verified-file.mjs": {
       "bytes": 4319,
       "sha256": "3a62e330eac5699cc534a9b2873505c44e45d3a0a100c7c609c37a253dedb80f"
-    },
-    "scripts/test-provision-ipm-assets.py": {
-      "bytes": 3053,
-      "sha256": "ab0d2a356263d83177cfcbe24db0c9bef450c06167e46b4588b08d1df1557f9b"
     },
     "scripts/test-public-reference-visual.mjs": {
       "bytes": 10248,
@@ -3395,10 +3511,6 @@
       "bytes": 3227,
       "sha256": "1decf6af4bfc29a9909dcabbe38d57c332bff1384b13be0d5b3327ff686bda5d"
     },
-    "scripts/test-refresh-package-frontend.py": {
-      "bytes": 6963,
-      "sha256": "f567d975fe40b1ee0152e38b7a5f7612cc51432fece7a1cf068c7dbbab8c1ea0"
-    },
     "scripts/test-slices.mjs": {
       "bytes": 3421,
       "sha256": "88c3d91f2a40ce7f3784f739bac1e9ebda80ca77bffcc058427670431a4c9a76"
@@ -3408,24 +3520,8 @@
       "sha256": "ef84342cf5c1d6a989b2876d312968065c85c42fdabfdf6d1ea82f03938d3da6"
     },
     "scripts/update-source-manifest.py": {
-      "bytes": 4694,
-      "sha256": "664312695dfa7b662ff22f1109392314ddc2ca6d62992becbbaa4268ee8158bc"
-    },
-    "src/DICOM3D/Assets.cls": {
-      "bytes": 1959,
-      "sha256": "353bc0ecabd8fc9aa122327f7046dbe3862422c6aad1fa911ddeb723d18f45c5"
-    },
-    "src/DICOM3D/Entry.cls": {
-      "bytes": 2781,
-      "sha256": "bec53bb4c2a5437304880c256ac177b65b60e7badb5f9384120f9700ddfb623f"
-    },
-    "src/DICOM3D/Health.cls": {
-      "bytes": 555,
-      "sha256": "82130f66f3c76b7d84229899d799cfb629675b039c7bac23b5e1615ec2aef68d"
-    },
-    "src/DICOM3D/InstallMigration.cls": {
-      "bytes": 42203,
-      "sha256": "c42d17a428d17c1bb7f1b58a9085c334020717ec1f7111853c81361490a383a0"
+      "bytes": 5596,
+      "sha256": "091e7a26460de2f1babb9a7741e514f6e7e2abe91674be06afdfaae0db9922ea"
     },
     "third-party/alpha-runtime-NOTICE.txt": {
       "bytes": 2728,
@@ -3820,5 +3916,5 @@
       "sha256": "0bff12ec3a70bec2e78d8248fa93510faed826a5bbe6428db44eeebb231f98fe"
     }
   },
-  "profile": "three-r3f-alpha"
+  "profile": "modular-ipm"
 }

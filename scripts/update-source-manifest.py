@@ -5,10 +5,11 @@ import re
 import subprocess
 import argparse
 import base64
+import xml.etree.ElementTree as ET
 from staged_git import StagedBlobReader
 
 parser = argparse.ArgumentParser()
-parser.add_argument('--profile', choices=('legacy', 'alpha'), default='legacy')
+parser.add_argument('--profile', choices=('legacy', 'alpha', 'modular'), default='legacy')
 args = parser.parse_args()
 
 root = Path(__file__).resolve().parents[1]
@@ -62,6 +63,17 @@ if args.profile == 'alpha':
     descriptor = json.loads(subprocess.check_output(['git', 'show', ':distribution-manifest.json'], cwd=root))
     if descriptor['version'] != alpha_version or descriptor['frontendProfile'] != 'three-r3f-alpha':
         raise ValueError('Source and distribution versions differ')
+elif args.profile == 'modular':
+    module = ET.fromstring(subprocess.check_output(['git', 'show', ':module.xml'], cwd=root)).find('.//Module')
+    ownership = json.loads(subprocess.check_output(['git', 'show', ':packages/asset-ownership.json'], cwd=root))
+    if module is None or module.findtext('Name') != 'dicom3d' or module.findtext('Version') != '0.8.5':
+        raise ValueError('Modular root identity differs')
+    if ownership.get('schema') != 'dicom3d-ipm-asset-ownership/v1' or ownership.get('version') != '0.8.5':
+        raise ValueError('Modular asset ownership identity differs')
+    manifest.update(distribution='DICOM3D v0.8.5 modular source inventory', version='0.8.5',
+                    profile='modular-ipm')
+    for key in ['publishedWebCommit', 'originalTag', 'originalTagContainsInstallationCompletion']:
+        manifest.pop(key)
 (root / 'source-manifest.json').write_bytes((json.dumps(manifest, indent=2) + '\n').encode('utf-8'))
 descriptor = {
     'distribution': 'DICOM3D Core', 'version': '0.6.5',

@@ -4,7 +4,7 @@ DICOM3D versions identify evidence-backed product milestones. Commits preserve w
 
 ## Current identity
 
-The current prerelease is **v0.7.0-alpha.1 — Anatomy & Imaging Foundation**. Its tag and published artifacts remain immutable. Documentation corrections, roadmap previews and demonstration media do not change that version. The preserved v0.6.5 release remains a rollback reference.
+The current published release is **v0.8.0 — Anatomy & Imaging Foundation**. Its tag and published artifacts remain immutable. The current development candidate is **v0.8.5 — Modular Platform Packaging**: a repository/IPM ownership restructure that is not published until its remaining release gates pass. The preserved v0.7.0-alpha.1 and v0.6.5 releases remain historical evidence and rollback references.
 
 ## Commits, prereleases and releases
 

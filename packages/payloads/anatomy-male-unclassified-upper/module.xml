@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-anatomy-male-unclassified-upper.ZPM">
+    <Module>
+      <Name>dicom3d-anatomy-male-unclassified-upper</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D package-owned payload: anatomy male unclassified upper</Description>
+      <Packaging>module</Packaging>
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-upper-middle.glb" Target="{$cspdir}dicom3d/atlas/male-unclassified-height-upper-middle.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-upper-middle.manifest.json" Target="{$cspdir}dicom3d/atlas/male-unclassified-height-upper-middle.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-upper.glb" Target="{$cspdir}dicom3d/atlas/male-unclassified-height-upper.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-unclassified-height-upper.manifest.json" Target="{$cspdir}dicom3d/atlas/male-unclassified-height-upper.manifest.json" />
+    </Module>
+  </Document>
+</Export>

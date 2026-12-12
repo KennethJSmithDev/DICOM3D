@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Export generator="Cache" version="25">
- <Document name="dicom3d.ZPM"><Module>
-  <Name>dicom3d</Name><Version>0.8.0</Version>
-  <Description>DICOM3D interactive anatomy and imaging research viewer; not for diagnostic use</Description>
-  <Packaging>module</Packaging><SourcesRoot>src</SourcesRoot>
-  <Resource Name="DICOM3D.PKG" />
-  <Invoke Class="DICOM3D.Assets" Method="Verify" Phase="Activate" When="After">
-    <Arg>{$cspdir}dicom3d/</Arg>
-  </Invoke>
-  <Invoke Class="DICOM3D.InstallMigration" Method="Retire051" Phase="Activate" When="After">
-    <Arg>{$cspdir}dicom3d/</Arg>
-  </Invoke>
-  <FileCopy Name="LICENSE" Target="{$cspdir}dicom3d/LICENSE" />
-  <FileCopy Name="NOTICE" Target="{$cspdir}dicom3d/NOTICE" />
-  <WebApplication Name="/dicom3d" NameSpace="USER" Path="{$cspdir}dicom3d/" Recurse="1" ServeFiles="3" ServeFilesTimeout="0" AutheEnabled="32" Resource="%Development" GroupById="DICOM3D" CookiePath="/" />
-  <WebApplication Name="/dicom3d/assets" NameSpace="USER" Path="{$cspdir}dicom3d/assets/" Recurse="1" ServeFiles="3" ServeFilesTimeout="3600" AutheEnabled="32" Resource="%Development" GroupById="DICOM3D" CookiePath="/" />
-  <WebApplication Name="/dicom3d-api" NameSpace="USER" DispatchClass="DICOM3D.Health" Recurse="0" ServeFiles="0" AutheEnabled="32" Resource="%Development" GroupById="DICOM3D" CookiePath="/" />
- </Module></Document>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d.ZPM">
+    <Module>
+      <Name>dicom3d</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D modular anatomy and imaging platform</Description>
+      <Packaging>module</Packaging>
+      <Dependencies>
+        <ModuleReference>
+          <Name>dicom3d-core</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-frontend</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+      </Dependencies>
+    </Module>
+  </Document>
 </Export>

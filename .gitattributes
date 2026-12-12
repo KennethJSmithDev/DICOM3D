@@ -14,9 +14,13 @@ public/assets/** -text -whitespace
 third-party/alpha/** -text -whitespace
 prototypes/alpha/viewer/src/public-research-loader.ts -text whitespace=cr-at-eol
 module.xml text eol=lf
-src/DICOM3D/Entry.cls text eol=lf
-src/DICOM3D/Health.cls text eol=lf
-src/DICOM3D/InstallMigration.cls text eol=lf
+packages/**/module.xml text eol=lf
+packages/**/*.json text eol=lf
+packages/core/src/DICOM3D/Binding.cls text eol=lf
+packages/core/src/DICOM3D/Health.cls text eol=lf
+packages/frontend/src/DICOM3D/Assets.cls text eol=lf
+packages/frontend/src/DICOM3D/Entry.cls text eol=lf
+packages/frontend/src/DICOM3D/InstallMigration.cls text eol=lf
 scripts/generate-retirement-051.py text eol=lf
 scripts/retired-filecopy-051.json text eol=lf
 source-manifest.json text eol=lf

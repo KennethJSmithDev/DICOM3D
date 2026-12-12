@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-anatomy-male-systems.ZPM">
+    <Module>
+      <Name>dicom3d-anatomy-male-systems</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D package-owned payload: anatomy male systems</Description>
+      <Packaging>module</Packaging>
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-abdomen.glb" Target="{$cspdir}dicom3d/atlas/male-classified-abdomen.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-abdomen.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-abdomen.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-body-envelope.glb" Target="{$cspdir}dicom3d/atlas/male-classified-body-envelope.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-body-envelope.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-body-envelope.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-cardiovascular.glb" Target="{$cspdir}dicom3d/atlas/male-classified-cardiovascular.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-cardiovascular.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-cardiovascular.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-head-and-nervous-system.glb" Target="{$cspdir}dicom3d/atlas/male-classified-head-and-nervous-system.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-head-and-nervous-system.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-head-and-nervous-system.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-lower-limbs.glb" Target="{$cspdir}dicom3d/atlas/male-classified-lower-limbs.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-lower-limbs.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-lower-limbs.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-pelvis.glb" Target="{$cspdir}dicom3d/atlas/male-classified-pelvis.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-pelvis.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-pelvis.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-skeleton.glb" Target="{$cspdir}dicom3d/atlas/male-classified-skeleton.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-skeleton.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-skeleton.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-thorax.glb" Target="{$cspdir}dicom3d/atlas/male-classified-thorax.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-thorax.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-thorax.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-upper-limbs.glb" Target="{$cspdir}dicom3d/atlas/male-classified-upper-limbs.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-upper-limbs.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-upper-limbs.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-vessels.glb" Target="{$cspdir}dicom3d/atlas/male-classified-vessels.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-classified-vessels.manifest.json" Target="{$cspdir}dicom3d/atlas/male-classified-vessels.manifest.json" />
+    </Module>
+  </Document>
+</Export>

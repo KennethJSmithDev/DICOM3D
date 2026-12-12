@@ -1,4 +1,6 @@
-# Split IPM installation candidate
+# Historical 0.8.0 split IPM installation candidate
+
+> Preserved engineering history. This external-provisioner design was superseded by the native dependency-owned 0.8.5 candidate. See [0.8.5 modular architecture](IPM_085_ARCHITECTURE.md) and [0.8.5 installation](INSTALL_085.md). To reproduce the commands below, use the v0.8.0-era source revision; the scripts now live under `scripts/legacy/ipm-080/` on the 0.8.5 development branch.
 
 This 0.8.0 source-module configuration separates the small IRIS module from the public viewer assets. It is distinct from the original self-contained GitHub release archive. The module does not automatically install the assets and requires the setup step below.
 

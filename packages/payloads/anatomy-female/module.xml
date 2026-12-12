@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-anatomy-female.ZPM">
+    <Module>
+      <Name>dicom3d-anatomy-female</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D package-owned payload: anatomy female</Description>
+      <Packaging>module</Packaging>
+      <FileCopy Name="prototypes/alpha/three-prototype/atlas-delta/HRA-FEMALE-NOTICE.txt" Target="{$cspdir}dicom3d/female-delta/HRA-FEMALE-NOTICE.txt" />
+      <FileCopy Name="prototypes/alpha/three-prototype/atlas-delta/female-delta.json" Target="{$cspdir}dicom3d/female-delta/female-delta.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/atlas-delta/female-reproductive-delta.glb" Target="{$cspdir}dicom3d/female-delta/female-reproductive-delta.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/atlas-delta/female-reproductive-delta.manifest.json" Target="{$cspdir}dicom3d/female-delta/female-reproductive-delta.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/atlas-delta/female-source-complete-delta.glb" Target="{$cspdir}dicom3d/female-delta/female-source-complete-delta.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/atlas-delta/female-source-complete-delta.manifest.json" Target="{$cspdir}dicom3d/female-delta/female-source-complete-delta.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/atlas-delta/female-source-native.json" Target="{$cspdir}dicom3d/female-delta/female-source-native.json" />
+      <FileCopy Name="public/assets/carnegie-stage20-LH1Cwx0s.glb" Target="{$cspdir}dicom3d/assets/carnegie-stage20-LH1Cwx0s.glb" />
+      <FileCopy Name="public/assets/fetus-in-uterus-BW8kn3SM.png" Target="{$cspdir}dicom3d/assets/fetus-in-uterus-BW8kn3SM.png" />
+      <FileCopy Name="public/assets/hra-full-term-DYO0M0Bj.glb" Target="{$cspdir}dicom3d/assets/hra-full-term-DYO0M0Bj.glb" />
+    </Module>
+  </Document>
+</Export>

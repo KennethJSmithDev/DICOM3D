@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-frontend.ZPM">
+    <Module>
+      <Name>dicom3d-frontend</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D replaceable browser presentation layer</Description>
+      <Packaging>module</Packaging>
+      <SourcesRoot>src</SourcesRoot>
+      <Dependencies>
+        <ModuleReference>
+          <Name>dicom3d-core</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-viewer-runtime</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-anatomy-male</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-anatomy-female</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+        <ModuleReference>
+          <Name>dicom3d-imaging-reference</Name>
+          <Version>0.8.5</Version>
+        </ModuleReference>
+      </Dependencies>
+      <Resource Name="DICOM3D.Assets.CLS" />
+      <Resource Name="DICOM3D.Entry.CLS" />
+      <Resource Name="DICOM3D.InstallMigration.CLS" />
+      <FileCopy Name="contracts/frontend-assets.json" Target="{$mgrdir}dicom3d/frontend-assets-0.8.5.json" />
+      <Invoke Class="DICOM3D.Assets" Method="Verify" Phase="Activate" When="After">
+        <Arg>{$cspdir}dicom3d/</Arg>
+        <Arg>{$mgrdir}dicom3d/frontend-assets-0.8.5.json</Arg>
+      </Invoke>
+      <Invoke Class="DICOM3D.InstallMigration" Method="Retire051" Phase="Activate" When="After">
+        <Arg>{$cspdir}dicom3d/</Arg>
+      </Invoke>
+      <WebApplication Name="/dicom3d" NameSpace="USER" Path="{$cspdir}dicom3d/" Recurse="1" ServeFiles="3" ServeFilesTimeout="0" AutheEnabled="32" Resource="%Development" GroupById="DICOM3D" CookiePath="/" />
+      <WebApplication Name="/dicom3d/assets" NameSpace="USER" Path="{$cspdir}dicom3d/assets/" Recurse="1" ServeFiles="3" ServeFilesTimeout="3600" AutheEnabled="32" Resource="%Development" GroupById="DICOM3D" CookiePath="/" />
+    </Module>
+  </Document>
+</Export>

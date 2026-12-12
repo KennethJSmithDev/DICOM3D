@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26">
+  <Document name="dicom3d-anatomy-male-metadata.ZPM">
+    <Module>
+      <Name>dicom3d-anatomy-male-metadata</Name>
+      <Version>0.8.5</Version>
+      <Description>DICOM3D package-owned payload: anatomy male metadata</Description>
+      <Packaging>module</Packaging>
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/LICENSE.md" Target="{$cspdir}dicom3d/atlas/LICENSE.md" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/index.json" Target="{$cspdir}dicom3d/atlas/index.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-source-table-repairs.glb" Target="{$cspdir}dicom3d/atlas/male-source-table-repairs.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-source-table-repairs.manifest.json" Target="{$cspdir}dicom3d/atlas/male-source-table-repairs.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-source43-recoveries.glb" Target="{$cspdir}dicom3d/atlas/male-source43-recoveries.glb" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/male-source43-recoveries.manifest.json" Target="{$cspdir}dicom3d/atlas/male-source43-recoveries.manifest.json" />
+      <FileCopy Name="prototypes/alpha/three-prototype/expanded-atlas/source-native.json" Target="{$cspdir}dicom3d/atlas/source-native.json" />
+    </Module>
+  </Document>
+</Export>

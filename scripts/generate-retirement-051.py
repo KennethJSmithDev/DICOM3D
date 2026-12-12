@@ -20,15 +20,14 @@ assert inventory['sourceArchiveSha256'] == '83b7c207b9c203b29e4ba8e622f2784c8bf7
 assert len(targets) == 204 and sum(r['bytes'] for r in targets.values()) == 1226267
 assert all(re.fullmatch(r'assets/[A-Za-z0-9_-]+\.js|reference/(male|female)(\.glb|\.manifest\.json)', n) for n in targets)
 assert all(set(r) == {'bytes', 'sha256'} and r['bytes'] > 0 and re.fullmatch(r'[0-9a-f]{64}', r['sha256']) for r in targets.values())
-current = [e.attrib['Target'].removeprefix('{$cspdir}dicom3d/') for e in ET.parse(root / 'module.xml').findall('.//FileCopy')]
-frontend = json.loads((root / 'public/demo-build-manifest.json').read_text(encoding='utf-8'))
-expected = {*frontend['files'], 'demo-build-manifest.json'}
-# The root IPM module provisions its pinned viewer separately; the full
-# frontend inventory still defines the paths the retirement must never touch.
-assert set(current) == {'LICENSE', 'NOTICE'} and len(current) == 2
-assert set(current) <= expected
+ownership = json.loads((root / 'packages/asset-ownership.json').read_text(encoding='utf-8'))
+assert ownership['schema'] == 'dicom3d-ipm-asset-ownership/v1'
+expected = {record['relativeTarget'] for record in ownership['files'].values()}
+# 0.8.5 package ownership replaces the root FileCopy list. The full installed
+# target set remains the boundary the 0.5.1 retirement must never touch.
+assert len(expected) == 124
 assert not set(targets) & expected
-entry = (root / 'src/DICOM3D/Entry.cls').read_text()
+entry = (root / 'packages/frontend/src/DICOM3D/Entry.cls').read_text()
 viewer_build = re.search(r'Parameter VIEWERBUILD = "([0-9a-f]{64})";', entry)[1]
 policy_hash = hashlib.sha256(json.dumps(targets, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
 assert policy_hash == '282c8029a22bcc6ab808489fd329ba6e37b66018768e2908c66e8cc1dc3cfb43', 'Retirement owner map differs from the independently verified051 policy'
@@ -147,7 +146,7 @@ ClassMethod Retire051(root As %String) As %Status [ Language = python ]
 }
 '''
 body = template.replace('__TARGETS__', json.dumps(targets, sort_keys=True, indent=4).replace('\n', '\n    ')).replace('__POLICY_SHA__', policy_hash).replace('__VIEWER_SHA__', viewer_build)
-destination = root / 'src/DICOM3D/InstallMigration.cls'
+destination = root / 'packages/frontend/src/DICOM3D/InstallMigration.cls'
 if args.check:
     assert destination.read_bytes() == body.encode(), 'Generated native retirement adapter is stale'
 else:
