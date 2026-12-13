@@ -1,6 +1,8 @@
 # DICOM3D 0.8.5 release candidate notes
 
-**Status:** development candidate. Not published.
+**Status:** development candidate on `main`. Not released or published to Open Exchange.
+
+The qualified packaging/rendering candidate was promoted to `main` from commit `38cae58ef50f0588f4d58221607e0b7c9ec199df`; later documentation-only reconciliation does not change the qualified runtime/package bytes.
 
 0.8.5 is a distribution-architecture milestone. It does not replace accepted anatomy/imaging behavior with a new renderer. Instead, the repository and IPM lifecycle now reflect the product's actual boundaries.
 

@@ -27,10 +27,10 @@ These structured milestone sections are the canonical input to the separate inte
 ### modular-platform-packaging | v0.8.5 candidate — explicit Core, Frontend and payload ownership
 - Status: IN_DEVELOPMENT
 - Outcome: Keep `dicom3d` as the one-product install while representing headless Core, replaceable Frontend and large anatomy/imaging payloads as native IPM dependencies.
-- Evidence: [0.8.5 architecture](docs/IPM_085_ARCHITECTURE.md); [local qualification receipt](docs/receipts/2026-12-12-ipm-085-modular-qualification.md); [candidate installation](docs/INSTALL_085.md).
+- Evidence: [0.8.5 architecture](docs/IPM_085_ARCHITECTURE.md); [local qualification receipt](docs/receipts/2026-12-12-ipm-085-modular-qualification.md); [committed-candidate visible rendering](docs/receipts/2026-12-12-ipm-085-visible-render.md); [candidate installation](docs/INSTALL_085.md).
 - Acceptance: Fresh top-level stock-IPM composition resolves all modules; exact package-owned payload hashes; dependency-safe install/uninstall; bounded publication representation; fresh representative visible rendering; authorized test-registry publication/readback.
 - Limits: Local dependency resolution does not establish hosted registry behavior. The registry ceiling remains undocumented. This milestone does not add clinical capability or imply Open Exchange publication.
-- Media: Reuse actual runtime imagery only after a fresh committed-candidate rendering smoke test; packaging qualification alone does not prove rendering.
+- Media: Fresh committed-candidate Edge/WebGL2 rendering passed on 2026-12-12; reuse only source-bound runtime imagery from qualified evidence. Packaging qualification alone still does not prove rendering.
 
 ### source-native-coverage | Finish justified source-native atlas corrections
 - Status: PLANNED

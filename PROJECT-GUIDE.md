@@ -5,40 +5,42 @@ For the shortest start, see the [README](README.md).
 <p align="center">
   <a href="https://kennethjsmithdev.github.io/DICOM3D/"><strong>Live Demo</strong></a>
   &nbsp;·&nbsp;
-  <a href="prototypes/alpha/three-prototype/"><strong>v0.8.0 Source</strong></a>
+  <a href="packages/"><strong>v0.8.5 Source</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.8.0"><strong>v0.8.0 Downloads</strong></a>
   &nbsp;·&nbsp;
   <a href="docs/INSTALL_CORE.md"><strong>Docker &amp; Core</strong></a>
   &nbsp;·&nbsp;
-  <a href="docs/INSTALL_080.md"><strong>IRIS / IPM Install</strong></a>
+  <a href="docs/INSTALL_085.md"><strong>Modular IPM</strong></a>
 </p>
 
 <p align="center"><img src="assets/branding/dicom3d-logo.png" alt="DICOM3D Logo" width="480"></p>
 
-**v0.8.0 — Anatomy & Imaging Foundation.** *From Pixels to Meaning.*
+**v0.8.5 development candidate — Modular Platform Packaging.** *One product, explicit ownership.*
 
 DICOM3D is an open-source interactive anatomy and medical imaging platform for exploring generalized reference anatomy, public imaging and source-linked segmentation. The web frontend uses **React and Three.js/React Three Fiber**, with an **NRX WebGPU atlas renderer** on supported devices and Three.js as a fallback. It is a research and educational platform, **not a clinically validated diagnostic tool**.
 
-**Current release:** [v0.8.0](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.8.0), with a standalone Core ZIP and IRIS/IPM archive. The [v0.7.0-alpha.1 downloads](docs/DOWNLOADS_070_ALPHA.md) and [v0.6.5 release](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.6.5) remain available as historical releases and rollback references.
+**Current published release:** [v0.8.0](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.8.0). The current `main` branch contains the unreleased **v0.8.5** modular packaging candidate: headless Core, replaceable Frontend and bounded anatomy/imaging ownership modules composed behind the normal `dicom3d` product identity. The [v0.7.0-alpha.1 downloads](docs/DOWNLOADS_070_ALPHA.md) and [v0.6.5 release](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.6.5) remain historical evidence and rollback references.
 
-New here? Follow the [five-minute beginner guide](docs/BEGINNER_GUIDE.md), then explore the [roadmap](ROADMAP.md). Milestones advance through [evidence and release approval](VERSIONING.md), not dates.
+New here? Follow the [five-minute beginner guide](docs/BEGINNER_GUIDE.md), then explore the [0.8.5 IPM architecture](docs/IPM_085_ARCHITECTURE.md) and [roadmap](ROADMAP.md). Milestones advance through [evidence and release approval](VERSIONING.md), not dates.
 
 ## Try it and download
 
-- **[Live Demo](https://kennethjsmithdev.github.io/DICOM3D/):** The existing deployed demo may serve an earlier release; check its displayed version. The 0.8.0 release did not update GitHub Pages.
-- **[v0.8.0 downloads](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.8.0):** Standalone Core ZIP, IPM archive, source and release notes.
-- **[Published v0.6.5 downloads](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.6.5):** Retained Babylon Lite Safe Demo ZIP and Core **source** ZIP; this is the previous release and rollback reference.
-- **[Core installation](docs/INSTALL_CORE.md)** and **[current IRIS/IPM setup](docs/INSTALL_080.md):** Choose the tagged archive or split source-module route; the 0.7.0 installer remains historical.
+- **[Live Demo](https://kennethjsmithdev.github.io/DICOM3D/):** The deployed demo is a separate publication surface and may serve an earlier release; check its displayed version.
+- **[v0.8.5 candidate architecture](docs/IPM_085_ARCHITECTURE.md):** Current `main` source for the modular Core, Frontend and bounded payload ownership model.
+- **[v0.8.0 downloads](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.8.0):** Current published standalone Core ZIP, IPM archive, source and release notes.
+- **[0.8.5 modular IPM candidate](docs/INSTALL_085.md):** Build and test the dependency-owned layout from this repository. Registry installation is not claimed until hosted publication/readback is qualified.
+- **[Published v0.6.5 downloads](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.6.5):** Retained Babylon Lite Safe Demo ZIP and Core **source** ZIP; preserved as a historical rollback reference.
 
 ## Install and integrate
 
-The **v0.8.0** standalone Core ZIP, source-directory IPM load and IPM archive passed fresh-install checks. A Docker Core image was built and tested locally; the previously published Docker Hub image and Open Exchange registry are not automatically updated by a GitHub release. There is no qualified in-place upgrade in this release:
+The **v0.8.5 candidate on `main`** has passed a fresh isolated stock-IPM composition test and a fresh headed Edge/WebGL2 rendering qualification from the exact committed package-owned frontend bytes. One top-level `dicom3d` load resolved all 12 internal ownership modules, installed all 124 expected frontend files with exact hashes, enforced Core dependency protection and passed dependency-safe teardown. Hosted registry publication remains a separate distribution gate:
 
-- **[Standalone Core](docs/INSTALL_CORE.md):** Extract the 0.8.0 ZIP and run it with Node.js 24, or build the Docker image from the tagged source. Core runs without IRIS, Orthanc or AI.
-- **[IRIS/IPM installation](docs/INSTALL_080.md):** The original 0.8.0 release archive is self-contained. The smaller [source-module installation](docs/INSTALL_SPLIT_IPM.md) provisions its verified public viewer assets separately before loading. A fresh isolated installation, authenticated access, restart and uninstall passed; the public IPM registry update is separate.
+- **[0.8.5 modular IPM candidate](docs/INSTALL_085.md):** Build the dependency-owned source layout from the canonical repository; see the [architecture](docs/IPM_085_ARCHITECTURE.md) and [qualification receipt](docs/receipts/2026-12-12-ipm-085-modular-qualification.md).
+- **[0.8.5 committed-candidate rendering](docs/receipts/2026-12-12-ipm-085-visible-render.md):** Representative startup, male/female anatomy, responsive layout, H000 imaging and teardown passed from the committed package-owned bytes.
+- **[Standalone Core](docs/INSTALL_CORE.md):** The currently published standalone Core distribution remains v0.8.0 until a separately approved release is published. Core runs without IRIS, Orthanc or AI.
+- **[Historical 0.8.0 IRIS/IPM installation](docs/INSTALL_080.md):** Preserved self-contained release packaging; the [split installer](docs/INSTALL_SPLIT_IPM.md) records the external-provisioner experiment that led to the native 0.8.5 ownership design.
 - **[v0.6.0 release downloads](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.6.0)** and **[packaging provenance](docs/PACKAGING_060.md):** Historical distribution identities, source/packaging boundaries and qualification receipts.
-- **[v0.6.5 downloads](https://github.com/KennethJSmithDev/DICOM3D/releases/tag/v0.6.5):** Previous Babylon Lite Safe Demo ZIP and Core source ZIP, not a v0.7.0-alpha installer.
 
 For the preserved Babylon Lite workstation, see the [Safe Demo build guide](docs/SAFE_DEMO.md) and [architecture and ownership](docs/ARCHITECTURE.md). Those documents describe the earlier implementation; the alpha's active frontend and source contracts are identified below. See the [changelog](CHANGELOG.md) and [release history](ROADMAP.md) for version-specific milestones.
 
